@@ -1,0 +1,1219 @@
+job_id,title,company,location,work_type,experience_level,years_experience,salary_min,salary_max,skills_listed,date_posted
+JP10001,Data Scientist,Pioneer Energy,Remote,Full-time,Mid,2,89000,109000,8,2026-07-24
+JP10002,Data Engineer,Summit Edu Tech,"Seattle, WA",Contract,Senior,8,,,10,2026-09-08
+JP10003,Machine Learning Engineer,Capitol Hill Games,"Redmond, WA",Full-time,Mid,2,,,6,2026-07-19
+JP10004,Business Intelligence Analyst,Puget Logistics,"Tacoma, WA",Full-time,Mid,2,,,3,2026-09-27
+JP10005,Data Analyst,Pioneer Energy,"Bellevue, WA",full-time,Mid,3,67000,82000,9,2026-09-05
+JP10006,Data Analyst,Puget Logistics,"Seattle, WA",Full-time,Mid,4,80000,98000,4,2026-08-27
+JP10007,Data Analyst,Evergreen Health Systems,"Redmond, WA",Full-time,Entry,0,,,6,2026-07-30
+JP10008,Machine Learning Engineer,Columbia Media,"Seattle, WA",Full-time,Mid,3,148000,181000,6,2026-08-02
+JP10009,Machine Learning Engineer,Northlake Software,"Tacoma, WA",Contract,Senior,6,,,7,2026-08-03
+JP10010,Software Engineer,Evergreen Health Systems,"Portland, OR",Full-time,Entry,1,129000,157000,3,2026-08-22
+JP10011,Data Analyst,Pioneer Energy,"Seattle, WA",Full-time,Lead,10,133000,162000,11,2026-08-27
+JP10012,Data Engineer,Cascade Analytics,"Bellevue, WA",Full-time,Mid,4,99000,121000,5,2026-08-07
+JP10013,Data Analyst,Sound Transit Data Co.,"Everett, WA",Full-time,Entry,1,71000,86000,3,2026-07-20
+JP10014,Business Intelligence Analyst,Sound Transit Data Co.,Remote,Full Time,Mid,4,86000,105000,9,2026-09-08
+JP10015,Machine Learning Engineer,Puget Logistics,"Bellevue, WA",Full-time,Mid,3,159000,194000,4,2026-09-10
+JP10016,Data Scientist,Columbia Media,"Seattle, WA",Full-time,Mid,4,,,4,2026-09-14
+JP10017,Software Engineer,Rainier Retail Group,"Redmond, WA",Contract,Mid,4,62,75,5,2026-07-15
+JP10018,Data Scientist,Summit Edu Tech,"Tacoma, WA",Full-time,Mid,3,120000,147000,6,2026-09-30
+JP10019,Machine Learning Engineer,Ballard Robotics,"Kirkland, WA",Full-time,Mid,3,,,6,2026-08-06
+JP10020,Data Analyst,Rainier Retail Group,Remote,Full-time,Senior,5,,,5,2026-08-28
+JP10021,Data Scientist,Columbia Media,"Seattle, WA",Full-time,Mid,2,90000,110000,13,2026-08-15
+JP10022,Machine Learning Engineer,Capitol Hill Games,"Redmond, WA",Full-time,Mid,4,174000,213000,4,2026-07-19
+JP10023,Machine Learning Engineer,Northlake Software,"Redmond, WA",Full-time,Mid,3,133000,162000,6,2026-07-22
+JP10024,Data Engineer,Summit Edu Tech,"Portland, OR",Full-time,Mid,2,91000,111000,3,2026-09-19
+JP10025,Machine Learning Engineer,Evergreen Health Systems,Remote,Part-time,Senior,5,57000,69000,9,2026-09-14
+JP10026,Data Engineer,Columbia Media,Remote,Full-time,Mid,4,,,5,2026-09-09
+JP10027,Data Engineer,Puget Logistics,"Tacoma, WA",Contract,Mid,3,163000,200000,6,2026-07-21
+JP10028,Data Engineer,Rainier Retail Group,"Seattle, WA",full-time,Mid,3,125000,153000,6,2026-07-15
+JP10029,Machine Learning Engineer,Capitol Hill Games,"Tacoma, WA",Full Time,Mid,3,124000,151000,5,2026-09-15
+JP10030,Analytics Engineer,Ballard Robotics,"Kirkland, WA",Full-time,Entry,1,85000,104000,7,2026-08-07
+JP10031,Software Engineer,Lakeside Biotech,"Bellevue, WA",Part-time,Entry,1,71000,87000,7,2026-07-29
+JP10032,Machine Learning Engineer,Northlake Software,Remote,Full-time,Entry,0,115000,141000,6,2026-07-04
+JP10033,Data Engineer,Olympic Insurance,"Seattle, WA",Full-time,Entry,0,84000,103000,4,2026-07-03
+JP10034,Data Engineer,Lakeside Biotech,"Bellevue, WA",Full-time,Mid,2,101000,124000,6,2026-08-28
+JP10035,Software Engineer,Puget Logistics,Remote,Contract,Entry,1,,,3,2026-08-28
+JP10036,Data Engineer,Ballard Robotics,"Seattle, WA",Full-time,Mid,4,119000,145000,4,2026-08-05
+JP10037,Data Analyst,Northlake Software,"Kirkland, WA",Contract,Mid,3,38,47,8,2026-08-04
+JP10038,Data Engineer,Rainier Retail Group,"Tacoma, WA",Full-time,Mid,2,113000,138000,10,2026-09-04
+JP10039,Data Analyst,Puget Logistics,"Bellevue, WA",Full-time,Mid,2,71000,87000,5,2026-07-28
+JP10040,Data Engineer,Capitol Hill Games,"Seattle, WA",Full-time,Mid,3,110000,134000,6,2026-08-05
+JP10041,Analytics Engineer,Pioneer Energy,"Seattle, WA",Part-time,Senior,6,62000,75000,4,2026-08-22
+JP10042,Data Scientist,Ballard Robotics,"Seattle, WA",Full-time,Senior,6,103000,125000,9,2026-09-05
+JP10043,Data Scientist,Emerald City Bank,"Kirkland, WA",Full Time,Lead,9,170000,208000,6,2026-07-12
+JP10044,Data Scientist,Northlake Software,Remote,Full-time,Mid,4,134000,164000,9,2026-07-01
+JP10045,Data Analyst,Capitol Hill Games,"Everett, WA",Full-time,Mid,3,101000,124000,8,2026-08-23
+JP10046,Data Engineer,Ballard Robotics,"Seattle, WA",Full Time,Senior,7,,,7,2026-08-12
+JP10047,Data Scientist,Ballard Robotics,Remote,Contract,Mid,3,,,10,2026-07-25
+JP10048,Data Analyst,Columbia Media,"Redmond, WA",Full-time,Entry,1,54000,66000,6,2026-08-02
+JP10049,Machine Learning Engineer,Pioneer Energy,"Redmond, WA",Full-time,Senior,6,157000,192000,5,2026-07-28
+JP10050,Data Engineer,Lakeside Biotech,"Tacoma, WA",Full-time,Mid,3,100000,123000,6,2026-09-20
+JP10051,Software Engineer,Columbia Media,"Bellevue, WA",Full-time,Mid,3,113000,138000,7,2026-09-08
+JP10052,Data Analyst,Sound Transit Data Co.,Remote,Full-time,Mid,3,72000,87000,10,2026-09-25
+JP10053,Business Intelligence Analyst,Evergreen Health Systems,"Kirkland, WA",full-time,Mid,3,85000,104000,9,2026-09-19
+JP10054,Data Scientist,Pioneer Energy,"Seattle, WA",Full-time,Entry,1,84000,103000,5,2026-07-24
+JP10055,Business Intelligence Analyst,Evergreen Health Systems,"Seattle, WA",Full-time,Mid,2,78000,95000,1,2026-08-27
+JP10056,Analytics Engineer,Olympic Insurance,Remote,Full-time,Senior,5,,,11,2026-08-15
+JP10057,Data Analyst,Ballard Robotics,"Tacoma, WA",Full-time,Mid,3,,,5,2026-07-03
+JP10058,Business Intelligence Analyst,Rainier Retail Group,"Seattle, WA",Full-time,Lead,9,73000,90000,9,2026-07-26
+JP10059,Business Intelligence Analyst,Summit Edu Tech,Remote,Contract,Mid,2,,,5,2026-08-27
+JP10060,Software Engineer,Olympic Insurance,"Seattle, WA",Full-time,Entry,1,98000,120000,9,2026-09-01
+JP10061,Data Analyst,Columbia Media,"Tacoma, WA",Contract,Mid,2,32,39,2,2026-09-22
+JP10062,Business Intelligence Analyst,Puget Logistics,"Bellevue, WA",Full Time,Mid,3,74000,91000,13,2026-09-13
+JP10063,Machine Learning Engineer,Columbia Media,"Bellevue, WA",Full-time,Mid,3,,,8,2026-08-14
+JP10064,Machine Learning Engineer,Lakeside Biotech,"Seattle, WA",full-time,Entry,1,134000,163000,4,2026-09-09
+JP10065,Data Analyst,Rainier Retail Group,"Seattle, WA",Full-time,Senior,8,76000,93000,10,2026-08-14
+JP10066,Machine Learning Engineer,Harbor Freight Tech,Remote,Contract,Mid,2,,,3,2026-09-17
+JP10067,Business Intelligence Analyst,Northlake Software,Remote,Full-time,Senior,8,101000,123000,7,2026-07-19
+JP10068,Data Engineer,Rainier Retail Group,"Portland, OR",Full-time,Senior,7,144000,176000,7,2026-09-07
+JP10069,Machine Learning Engineer,Rainier Retail Group,"Portland, OR",Full Time,Senior,5,156000,191000,3,2026-07-24
+JP10070,Analytics Engineer,Emerald City Bank,Remote,Contract,Mid,3,,,8,2026-08-05
+JP10071,Data Scientist,Evergreen Health Systems,"Redmond, WA",full-time,Senior,5,113000,138000,3,2026-07-25
+JP10072,Business Intelligence Analyst,Pioneer Energy,"Redmond, WA",Full-time,Mid,3,86000,105000,6,2026-09-06
+JP10073,Data Scientist,Harbor Freight Tech,"Tacoma, WA",Full-time,Lead,9,151000,185000,7,2026-08-03
+JP10074,Software Engineer,Harbor Freight Tech,"Portland, OR",Full-time,Mid,2,128000,156000,3,2026-08-17
+JP10075,Data Scientist,Cascade Analytics,"Seattle, WA",Full-time,Senior,6,111000,136000,8,2026-08-22
+JP10076,Data Analyst,Emerald City Bank,"Redmond, WA",Full-time,Lead,9,94000,115000,10,2026-08-16
+JP10077,Software Engineer,Summit Edu Tech,"Redmond, WA",Full-time,Entry,1,85000,104000,4,2026-09-19
+JP10078,Software Engineer,Evergreen Health Systems,"Redmond, WA",Full-time,Mid,2,,,6,2026-07-13
+JP10079,Data Scientist,Cascade Analytics,"Bellevue, WA",full-time,Senior,5,135000,165000,7,2026-08-11
+JP10080,Data Analyst,Olympic Insurance,"Redmond, WA",Contract,Senior,5,,,9,2026-09-18
+JP10081,Data Engineer,Summit Edu Tech,Remote,Full Time,Senior,8,138000,169000,3,2026-07-04
+JP10082,Data Engineer,Ballard Robotics,"Portland, OR",Contract,Mid,4,147000,180000,4,2026-07-31
+JP10083,Analytics Engineer,Lakeside Biotech,"Seattle, WA",Full-time,Senior,6,98000,120000,10,2026-07-08
+JP10084,Data Analyst,Columbia Media,"Seattle, WA",Full Time,Entry,0,60000,73000,5,2026-07-06
+JP10085,Data Engineer,Olympic Insurance,"Seattle, WA",Full-time,Entry,1,119000,145000,3,2026-08-10
+JP10086,Data Engineer,Ballard Robotics,"Bellevue, WA",Contract,Mid,3,,,7,2026-09-02
+JP10087,Data Engineer,Emerald City Bank,"Seattle, WA",Full-time,Senior,6,158000,193000,7,2026-08-10
+JP10088,Business Intelligence Analyst,Harbor Freight Tech,"Seattle, WA",Full-time,Mid,3,55000,67000,6,2026-09-22
+JP10089,Data Engineer,Summit Edu Tech,"Everett, WA",Full-time,Entry,0,92000,112000,3,2026-08-31
+JP10090,Data Analyst,Sound Transit Data Co.,Remote,Full-time,Senior,5,85000,103000,6,2026-09-06
+JP10091,Data Scientist,Sound Transit Data Co.,Remote,Full-time,Mid,3,95000,116000,7,2026-07-22
+JP10092,Machine Learning Engineer,Lakeside Biotech,"Everett, WA",Full-time,Mid,3,122000,149000,5,2026-09-17
+JP10093,Data Scientist,Olympic Insurance,"Seattle, WA",Full-time,Entry,0,97000,119000,5,2026-08-09
+JP10094,Data Scientist,Sound Transit Data Co.,Remote,Full-time,Mid,2,108000,132000,7,2026-07-05
+JP10095,Data Engineer,Olympic Insurance,Remote,Full-time,Mid,2,106000,129000,5,2026-07-05
+JP10096,Machine Learning Engineer,Ballard Robotics,"Seattle, WA",Full-time,Mid,3,130000,159000,4,2026-07-21
+JP10097,Data Analyst,Summit Edu Tech,"Seattle, WA",Part-time,Mid,3,,,6,2026-07-25
+JP10098,Machine Learning Engineer,Pioneer Energy,"Bellevue, WA",Full-time,Entry,1,115000,141000,6,2026-08-25
+JP10099,Business Intelligence Analyst,Summit Edu Tech,"Seattle, WA",Full-time,Mid,3,79000,96000,11,2026-09-10
+JP10100,Data Engineer,Pioneer Energy,Remote,full-time,Senior,7,,,7,2026-08-04
+JP10101,Data Engineer,Olympic Insurance,"Bellevue, WA",Contract,Senior,6,67,82,3,2026-09-21
+JP10102,Analytics Engineer,Rainier Retail Group,"Redmond, WA",full-time,Entry,1,97000,118000,7,2026-07-20
+JP10103,Business Intelligence Analyst,Cascade Analytics,Remote,Full-time,Mid,2,86000,105000,5,2026-07-04
+JP10104,Machine Learning Engineer,Northlake Software,"Seattle, WA",Contract,Mid,2,105000,129000,2,2026-09-03
+JP10105,Data Analyst,Olympic Insurance,"Redmond, WA",Full-time,Mid,3,62000,76000,7,2026-09-23
+JP10106,Data Scientist,Evergreen Health Systems,"Seattle, WA",Full-time,Mid,4,,,4,2026-09-08
+JP10107,Analytics Engineer,Pioneer Energy,"Portland, OR",Full-time,Entry,1,,,13,2026-09-25
+JP10108,Data Analyst,Pioneer Energy,"Redmond, WA",Full-time,Mid,4,84000,103000,7,2026-09-13
+JP10109,Machine Learning Engineer,Capitol Hill Games,"Bellevue, WA",Full Time,Senior,6,133000,162000,6,2026-08-22
+JP10110,Business Intelligence Analyst,Northlake Software,"Bellevue, WA",Full-time,Mid,3,,,7,2026-07-17
+JP10111,Data Analyst,Northlake Software,"Seattle, WA",Contract,Mid,2,29,36,4,2026-08-06
+JP10112,Data Analyst,Lakeside Biotech,"Bellevue, WA",Full-time,Mid,4,,,9,2026-07-07
+JP10113,Data Analyst,Columbia Media,"Tacoma, WA",Full-time,Mid,2,,,7,2026-09-20
+JP10114,Software Engineer,Capitol Hill Games,"Kirkland, WA",Full Time,Senior,5,117000,143000,8,2026-07-03
+JP10115,Data Scientist,Rainier Retail Group,Remote,Full-time,Mid,4,,,5,2026-08-07
+JP10116,Machine Learning Engineer,Emerald City Bank,"Bellevue, WA",Full-time,Mid,3,113000,138000,6,2026-07-08
+JP10117,Data Engineer,Cascade Analytics,Remote,Full-time,Mid,3,109000,133000,7,2026-08-26
+JP10118,Business Intelligence Analyst,Sound Transit Data Co.,"Bellevue, WA",Full Time,Mid,3,88000,108000,4,2026-09-28
+JP10119,Data Engineer,Sound Transit Data Co.,"Seattle, WA",Full-time,Mid,3,100000,122000,4,2026-07-29
+JP10120,Data Scientist,Ballard Robotics,"Redmond, WA",Contract,Mid,3,,,5,2026-07-27
+JP10121,Data Scientist,Cascade Analytics,"Bellevue, WA",Full-time,Entry,1,85000,104000,11,2026-09-24
+JP10122,Data Analyst,Rainier Retail Group,Remote,Full-time,Mid,4,75000,91000,2,2026-08-15
+JP10123,Data Scientist,Evergreen Health Systems,"Everett, WA",Full-time,Mid,4,129000,158000,6,2026-07-18
+JP10124,Data Analyst,Summit Edu Tech,"Redmond, WA",Full-time,Senior,7,,,5,2026-09-28
+JP10125,Data Engineer,Pioneer Energy,"Bellevue, WA",Full-time,Senior,7,107000,131000,4,2026-09-06
+JP10126,Data Engineer,Lakeside Biotech,"Redmond, WA",Full-time,Entry,0,,,5,2026-08-28
+JP10127,Business Intelligence Analyst,Emerald City Bank,"Seattle, WA",Full-time,Mid,4,88000,108000,3,2026-09-27
+JP10128,Data Engineer,Evergreen Health Systems,"Everett, WA",Contract,Mid,2,49,60,9,2026-09-11
+JP10129,Software Engineer,Sound Transit Data Co.,"Kirkland, WA",Full-time,Entry,1,,,5,2026-07-23
+JP10130,Data Scientist,Harbor Freight Tech,Remote,Contract,Senior,5,,,8,2026-09-23
+JP10131,Data Analyst,Cascade Analytics,"Seattle, WA",full-time,Senior,7,91000,111000,4,2026-09-09
+JP10132,Business Intelligence Analyst,Cascade Analytics,Remote,Full-time,Lead,12,107000,131000,5,2026-09-21
+JP10133,Business Intelligence Analyst,Harbor Freight Tech,"Portland, OR",Full-time,Mid,3,78000,95000,11,2026-09-07
+JP10134,Data Engineer,Harbor Freight Tech,"Seattle, WA",Full-time,Senior,7,144000,176000,2,2026-09-10
+JP10135,Machine Learning Engineer,Rainier Retail Group,"Kirkland, WA",Full-time,Mid,2,152000,186000,5,2026-08-28
+JP10136,Analytics Engineer,Harbor Freight Tech,"Seattle, WA",Contract,Senior,7,,,8,2026-08-07
+JP10137,Data Scientist,Columbia Media,"Seattle, WA",Full-time,Mid,2,141000,172000,2,2026-07-27
+JP10138,Analytics Engineer,Evergreen Health Systems,Remote,Full-time,Mid,3,84000,102000,3,2026-09-05
+JP10139,Data Engineer,Harbor Freight Tech,"Tacoma, WA",Full-time,Mid,4,,,5,2026-08-26
+JP10140,Data Engineer,Lakeside Biotech,"Redmond, WA",Full-time,Entry,1,,,6,2026-08-08
+JP10141,Data Scientist,Evergreen Health Systems,"Seattle, WA",Full-time,Mid,2,92000,113000,4,2026-07-02
+JP10142,Data Scientist,Northlake Software,"Tacoma, WA",Full-time,Entry,1,97000,119000,5,2026-07-02
+JP10143,Machine Learning Engineer,Evergreen Health Systems,"Bellevue, WA",Full-time,Senior,8,157000,192000,5,2026-09-15
+JP10144,Business Intelligence Analyst,Puget Logistics,"Tacoma, WA",Contract,Senior,5,,,5,2026-08-17
+JP10145,Data Analyst,Harbor Freight Tech,"Seattle, WA",Full-time,Mid,3,,,3,2026-07-27
+JP10146,Business Intelligence Analyst,Lakeside Biotech,"Portland, OR",Full Time,Entry,1,,,11,2026-07-12
+JP10147,Analytics Engineer,Pioneer Energy,Remote,Contract,Lead,14,149000,183000,7,2026-07-07
+JP10148,Software Engineer,Columbia Media,"Redmond, WA",Full-time,Mid,3,96000,118000,11,2026-09-26
+JP10149,Software Engineer,Evergreen Health Systems,"Bellevue, WA",Full-time,Mid,3,111000,135000,7,2026-07-26
+JP10150,Data Analyst,Cascade Analytics,"Bellevue, WA",Full-time,Mid,3,71000,86000,4,2026-09-17
+JP10151,Data Engineer,Capitol Hill Games,"Seattle, WA",Full Time,Senior,6,101000,123000,6,2026-08-08
+JP10152,Data Engineer,Rainier Retail Group,"Kirkland, WA",Full-time,Entry,0,,,9,2026-09-20
+JP10153,Data Scientist,Olympic Insurance,"Bellevue, WA",Contract,Senior,7,,,10,2026-09-28
+JP10154,Data Scientist,Cascade Analytics,"Portland, OR",Full-time,Entry,1,90000,110000,5,2026-09-12
+JP10155,Data Engineer,Pioneer Energy,"Bellevue, WA",Contract,Mid,4,,,4,2026-07-17
+JP10156,Data Scientist,Capitol Hill Games,"Seattle, WA",Full-time,Mid,3,89000,108000,6,2026-09-05
+JP10157,Data Scientist,Northlake Software,Remote,Full-time,Mid,4,,,6,2026-09-29
+JP10158,Data Analyst,Puget Logistics,Remote,Full-time,Mid,2,64000,78000,5,2026-09-10
+JP10159,Business Intelligence Analyst,Cascade Analytics,"Bellevue, WA",full-time,Entry,1,78000,95000,5,2026-09-26
+JP10160,Data Analyst,Columbia Media,"Redmond, WA",Full-time,Mid,4,80000,98000,5,2026-09-18
+JP10161,Business Intelligence Analyst,Lakeside Biotech,"Seattle, WA",Contract,Senior,8,,,8,2026-09-19
+JP10162,Analytics Engineer,Columbia Media,"Seattle, WA",Contract,Mid,3,,,8,2026-08-04
+JP10163,Machine Learning Engineer,Lakeside Biotech,"Bellevue, WA",Full-time,Mid,4,171000,209000,9,2026-07-19
+JP10164,Data Analyst,Northlake Software,Remote,Contract,Mid,2,96000,117000,2,2026-09-25
+JP10165,Machine Learning Engineer,Lakeside Biotech,"Portland, OR",Full-time,Mid,4,,,4,2026-07-11
+JP10166,Data Analyst,Sound Transit Data Co.,"Redmond, WA",full-time,Mid,2,81000,99000,5,2026-08-25
+JP10167,Data Engineer,Rainier Retail Group,"Redmond, WA",Full-time,Entry,1,,,2,2026-08-21
+JP10168,Data Engineer,Ballard Robotics,"Redmond, WA",Contract,Senior,6,,,7,2026-09-07
+JP10169,Data Engineer,Summit Edu Tech,"Seattle, WA",Contract,Mid,2,,,7,2026-09-29
+JP10170,Data Analyst,Capitol Hill Games,"Seattle, WA",Contract,Lead,9,,,7,2026-08-14
+JP10171,Data Engineer,Northlake Software,"Everett, WA",Full-time,Mid,2,88000,108000,3,2026-09-28
+JP10172,Data Scientist,Puget Logistics,"Kirkland, WA",Full-time,Mid,2,102000,124000,7,2026-09-29
+JP10173,Data Scientist,Harbor Freight Tech,"Seattle, WA",Full-time,Mid,4,,,3,2026-08-12
+JP10174,Data Engineer,Summit Edu Tech,"Redmond, WA",Full-time,Senior,6,128000,156000,9,2026-09-14
+JP10175,Data Analyst,Sound Transit Data Co.,"Redmond, WA",Contract,Mid,3,,,4,2026-08-14
+JP10176,Data Engineer,Harbor Freight Tech,"Bellevue, WA",Full-time,Senior,5,103000,126000,7,2026-08-08
+JP10177,Business Intelligence Analyst,Sound Transit Data Co.,Remote,Full-time,Mid,2,63000,77000,8,2026-07-02
+JP10178,Data Analyst,Capitol Hill Games,"Portland, OR",Full-time,Mid,3,76000,93000,2,2026-07-16
+JP10179,Software Engineer,Olympic Insurance,"Seattle, WA",Full-time,Entry,0,,,6,2026-08-01
+JP10180,Analytics Engineer,Ballard Robotics,"Bellevue, WA",Full-time,Senior,7,140000,172000,6,2026-09-06
+JP10181,Data Scientist,Pioneer Energy,"Seattle, WA",Full-time,Mid,3,,,5,2026-07-02
+JP10182,Data Engineer,Olympic Insurance,"Seattle, WA",Contract,Mid,2,44,54,8,2026-07-17
+JP10183,Data Scientist,Harbor Freight Tech,Remote,Contract,Mid,2,,,7,2026-07-16
+JP10184,Data Engineer,Summit Edu Tech,"Portland, OR",Full-time,Senior,8,135000,165000,6,2026-09-13
+JP10185,Business Intelligence Analyst,Olympic Insurance,"Everett, WA",Full-time,Mid,2,93000,113000,8,2026-09-30
+JP10186,Data Analyst,Emerald City Bank,"Bellevue, WA",Full Time,Entry,1,,,6,2026-07-16
+JP10187,Data Scientist,Pioneer Energy,"Bellevue, WA",Full-time,Mid,4,,,6,2026-07-31
+JP10188,Data Engineer,Ballard Robotics,"Seattle, WA",Full Time,Mid,4,116000,141000,4,2026-07-15
+JP10189,Data Analyst,Harbor Freight Tech,Remote,Full-time,Mid,4,72000,88000,6,2026-09-22
+JP10190,Data Scientist,Capitol Hill Games,"Tacoma, WA",Contract,Mid,2,,,9,2026-09-26
+JP10191,Business Intelligence Analyst,Sound Transit Data Co.,Remote,Full-time,Mid,4,74000,90000,6,2026-09-18
+JP10192,Data Scientist,Lakeside Biotech,"Bellevue, WA",Full-time,Senior,8,161000,196000,5,2026-09-25
+JP10193,Business Intelligence Analyst,Rainier Retail Group,"Seattle, WA",Full-time,Senior,7,,,10,2026-09-13
+JP10194,Data Analyst,Pioneer Energy,"Seattle, WA",Full-time,Mid,3,,,1,2026-07-04
+JP10195,Machine Learning Engineer,Harbor Freight Tech,"Seattle, WA",Part-time,Entry,1,65000,79000,5,2026-07-20
+JP10196,Data Engineer,Ballard Robotics,"Redmond, WA",Full-time,Entry,1,74000,91000,7,2026-09-02
+JP10197,Data Analyst,Sound Transit Data Co.,"Seattle, WA",Full-time,Entry,1,,,9,2026-09-08
+JP10198,Data Analyst,Cascade Analytics,"Seattle, WA",Full-time,Mid,2,,,3,2026-09-16
+JP10199,Data Analyst,Olympic Insurance,"Seattle, WA",Full-time,Mid,4,74000,90000,12,2026-07-10
+JP10200,Data Analyst,Evergreen Health Systems,"Redmond, WA",Full-time,Mid,4,89000,109000,8,2026-07-07
+JP10201,Machine Learning Engineer,Northlake Software,"Tacoma, WA",Full-time,Mid,4,106000,129000,3,2026-09-12
+JP10202,Software Engineer,Rainier Retail Group,"Kirkland, WA",Full-time,Mid,2,,,6,2026-08-26
+JP10203,Analytics Engineer,Emerald City Bank,"Seattle, WA",Full-time,Senior,5,98000,120000,5,2026-08-22
+JP10204,Data Engineer,Puget Logistics,"Bellevue, WA",Full-time,Entry,0,94000,115000,8,2026-09-06
+JP10205,Business Intelligence Analyst,Cascade Analytics,"Redmond, WA",Full-time,Entry,1,58000,71000,5,2026-08-26
+JP10206,Software Engineer,Puget Logistics,"Kirkland, WA",Full-time,Lead,15,215000,262000,10,2026-09-29
+JP10207,Data Analyst,Northlake Software,"Redmond, WA",Full-time,Entry,1,82000,101000,5,2026-09-16
+JP10208,Data Scientist,Harbor Freight Tech,"Bellevue, WA",Contract,Entry,1,,,7,2026-07-22
+JP10209,Software Engineer,Northlake Software,"Seattle, WA",Full-time,Mid,2,,,1,2026-08-27
+JP10210,Data Analyst,Columbia Media,"Seattle, WA",full-time,Senior,6,78000,96000,10,2026-08-21
+JP10211,Data Analyst,Sound Transit Data Co.,Remote,Full-time,Mid,2,66000,81000,6,2026-08-06
+JP10212,Data Engineer,Summit Edu Tech,"Everett, WA",Full Time,Mid,3,98000,119000,4,2026-08-30
+JP10213,Data Analyst,Pioneer Energy,"Portland, OR",Full-time,Entry,1,,,5,2026-08-20
+JP10214,Data Analyst,Olympic Insurance,"Tacoma, WA",Full-time,Lead,13,106000,130000,7,2026-09-10
+JP10215,Data Analyst,Northlake Software,"Seattle, WA",Contract,Senior,5,,,7,2026-08-28
+JP10216,Data Engineer,Puget Logistics,"Everett, WA",Full-time,Senior,6,,,6,2026-09-14
+JP10217,Data Engineer,Olympic Insurance,"Bellevue, WA",Full Time,Entry,1,100000,122000,7,2026-09-21
+JP10218,Software Engineer,Sound Transit Data Co.,"Portland, OR",Full-time,Entry,1,86000,105000,2,2026-08-19
+JP10219,Machine Learning Engineer,Ballard Robotics,Remote,Contract,Mid,4,,,5,2026-09-23
+JP10220,Data Scientist,Lakeside Biotech,"Kirkland, WA",Contract,Senior,5,,,10,2026-09-06
+JP10221,Machine Learning Engineer,Ballard Robotics,"Everett, WA",Full-time,Mid,4,131000,160000,7,2026-07-07
+JP10222,Business Intelligence Analyst,Evergreen Health Systems,Remote,Contract,Mid,2,82000,101000,12,2026-07-30
+JP10223,Data Scientist,Harbor Freight Tech,"Seattle, WA",Full-time,Mid,3,117000,143000,7,2026-09-26
+JP10224,Data Analyst,Puget Logistics,"Everett, WA",Contract,Senior,5,,,4,2026-08-18
+JP10225,Data Scientist,Lakeside Biotech,"Seattle, WA",Part-time,Mid,3,65000,80000,8,2026-08-08
+JP10226,Data Scientist,Summit Edu Tech,"Redmond, WA",Full-time,Entry,1,70000,86000,7,2026-07-10
+JP10227,Data Analyst,Evergreen Health Systems,"Seattle, WA",Full-time,Lead,9,106000,129000,4,2026-08-26
+JP10228,Data Analyst,Olympic Insurance,"Seattle, WA",Full-time,Mid,4,88000,107000,9,2026-09-30
+JP10229,Data Analyst,Northlake Software,"Tacoma, WA",Full Time,Entry,0,72000,89000,5,2026-09-30
+JP10230,Data Analyst,Sound Transit Data Co.,"Seattle, WA",Full-time,Senior,6,99000,121000,4,2026-09-13
+JP10231,Data Engineer,Puget Logistics,"Redmond, WA",Full Time,Senior,8,133000,162000,6,2026-08-18
+JP10232,Machine Learning Engineer,Columbia Media,"Seattle, WA",full-time,Senior,7,174000,213000,9,2026-09-07
+JP10233,Data Analyst,Capitol Hill Games,"Seattle, WA",Full-time,Entry,1,73000,90000,5,2026-08-15
+JP10234,Data Analyst,Lakeside Biotech,"Bellevue, WA",Full-time,Mid,2,60000,73000,7,2026-09-15
+JP10235,Data Engineer,Pioneer Energy,"Seattle, WA",Full-time,Senior,6,,,10,2026-08-20
+JP10236,Data Engineer,Northlake Software,"Kirkland, WA",Full-time,Senior,8,132000,162000,5,2026-09-21
+JP10237,Business Intelligence Analyst,Emerald City Bank,"Tacoma, WA",Full Time,Mid,4,,,6,2026-09-05
+JP10238,Data Analyst,Ballard Robotics,"Seattle, WA",Full-time,Mid,3,,,2,2026-07-10
+JP10239,Data Engineer,Capitol Hill Games,Remote,Full-time,Entry,0,,,6,2026-09-01
+JP10240,Business Intelligence Analyst,Emerald City Bank,"Portland, OR",Full-time,Senior,5,65000,79000,5,2026-07-31
+JP10241,Data Engineer,Emerald City Bank,"Seattle, WA",Full-time,Mid,2,114000,139000,6,2026-09-24
+JP10242,Business Intelligence Analyst,Emerald City Bank,"Kirkland, WA",Full-time,Senior,6,82000,101000,6,2026-08-08
+JP10243,Software Engineer,Summit Edu Tech,"Redmond, WA",Full-time,Senior,7,,,7,2026-07-28
+JP10244,Machine Learning Engineer,Olympic Insurance,"Seattle, WA",Full-time,Mid,4,178000,218000,6,2026-09-28
+JP10245,Data Analyst,Sound Transit Data Co.,"Seattle, WA",Full-time,Entry,1,72000,88000,6,2026-08-02
+JP10246,Data Scientist,Olympic Insurance,"Everett, WA",Full-time,Mid,3,83000,101000,3,2026-09-22
+JP10247,Data Analyst,Evergreen Health Systems,"Bellevue, WA",Full-time,Mid,2,,,8,2026-09-09
+JP10248,Data Engineer,Ballard Robotics,"Seattle, WA",Full Time,Mid,4,97000,118000,5,2026-09-11
+JP10249,Data Scientist,Cascade Analytics,"Seattle, WA",Full-time,Senior,6,115000,141000,8,2026-09-21
+JP10250,Business Intelligence Analyst,Emerald City Bank,"Seattle, WA",Contract,Mid,3,,,7,2026-09-22
+JP10251,Analytics Engineer,Emerald City Bank,"Tacoma, WA",Full-time,Senior,5,,,8,2026-08-25
+JP10252,Machine Learning Engineer,Rainier Retail Group,Remote,Full-time,Entry,0,,,5,2026-08-18
+JP10253,Data Analyst,Capitol Hill Games,"Seattle, WA",Full-time,Mid,2,70000,86000,5,2026-07-01
+JP10254,Data Engineer,Columbia Media,Remote,Full-time,Entry,1,109000,133000,9,2026-07-25
+JP10255,Data Analyst,Harbor Freight Tech,"Everett, WA",Full Time,Mid,2,64000,78000,7,2026-07-20
+JP10256,Data Analyst,Lakeside Biotech,"Bellevue, WA",Full-time,Senior,8,75000,92000,8,2026-08-14
+JP10257,Data Scientist,Lakeside Biotech,"Bellevue, WA",Full Time,Entry,1,99000,121000,9,2026-08-27
+JP10258,Data Analyst,Harbor Freight Tech,"Bellevue, WA",Full-time,Mid,4,,,4,2026-08-31
+JP10259,Data Analyst,Northlake Software,Remote,Full-time,Senior,5,107000,131000,7,2026-07-24
+JP10260,Data Analyst,Puget Logistics,"Seattle, WA",Full-time,Mid,3,75000,92000,7,2026-09-20
+JP10261,Data Analyst,Evergreen Health Systems,"Seattle, WA",Full-time,Mid,3,90000,109000,14,2026-07-02
+JP10262,Machine Learning Engineer,Cascade Analytics,Remote,Full-time,Entry,1,114000,140000,3,2026-07-28
+JP10263,Business Intelligence Analyst,Evergreen Health Systems,"Seattle, WA",Full-time,Senior,5,72000,88000,4,2026-09-05
+JP10264,Data Analyst,Columbia Media,Remote,Full-time,Entry,1,84000,103000,3,2026-08-25
+JP10265,Data Analyst,Harbor Freight Tech,"Seattle, WA",Full-time,Mid,4,83000,101000,4,2026-08-15
+JP10266,Data Engineer,Pioneer Energy,Remote,Full-time,Mid,3,,,7,2026-07-31
+JP10267,Business Intelligence Analyst,Olympic Insurance,Remote,Full Time,Senior,5,76000,93000,5,2026-08-03
+JP10268,Analytics Engineer,Rainier Retail Group,Remote,Full-time,Senior,5,110000,134000,6,2026-09-28
+JP10269,Machine Learning Engineer,Northlake Software,"Redmond, WA",Full-time,Mid,3,,,12,2026-07-15
+JP10270,Data Engineer,Pioneer Energy,"Bellevue, WA",Full-time,Mid,2,89000,109000,8,2026-07-16
+JP10271,Analytics Engineer,Ballard Robotics,"Redmond, WA",Full-time,Entry,1,,,6,2026-08-18
+JP10272,Data Scientist,Harbor Freight Tech,"Bellevue, WA",Full-time,Senior,7,112000,137000,4,2026-08-31
+JP10273,Machine Learning Engineer,Emerald City Bank,Remote,Full-time,Senior,8,136000,166000,9,2026-09-21
+JP10274,Data Scientist,Rainier Retail Group,"Portland, OR",Contract,Entry,1,55,68,6,2026-07-13
+JP10275,Data Analyst,Capitol Hill Games,Remote,Full-time,Senior,8,,,11,2026-07-12
+JP10276,Data Scientist,Columbia Media,"Seattle, WA",full-time,Lead,11,190000,233000,10,2026-07-31
+JP10277,Machine Learning Engineer,Northlake Software,Remote,Full-time,Mid,3,158000,193000,5,2026-09-28
+JP10278,Machine Learning Engineer,Ballard Robotics,"Seattle, WA",Full Time,Entry,1,104000,128000,7,2026-07-19
+JP10279,Data Analyst,Pioneer Energy,"Portland, OR",Full-time,Mid,4,88000,107000,11,2026-09-03
+JP10280,Analytics Engineer,Puget Logistics,"Seattle, WA",Full-time,Mid,4,101000,123000,8,2026-08-17
+JP10281,Data Scientist,Pioneer Energy,Remote,Full-time,Entry,1,89000,109000,5,2026-07-26
+JP10282,Data Engineer,Olympic Insurance,"Seattle, WA",Full-time,Entry,0,84000,103000,4,2026-07-03
+JP10283,Software Engineer,Puget Logistics,"Bellevue, WA",Contract,Senior,6,,,5,2026-09-26
+JP10284,Software Engineer,Pioneer Energy,"Everett, WA",Full-time,Mid,3,103000,126000,12,2026-09-19
+JP10285,Data Analyst,Emerald City Bank,Remote,Full-time,Senior,8,98000,120000,6,2026-08-07
+JP10286,Data Engineer,Lakeside Biotech,"Seattle, WA",Full-time,Senior,5,155000,190000,5,2026-09-13
+JP10287,Data Engineer,Emerald City Bank,"Bellevue, WA",Full-time,Mid,2,142000,173000,7,2026-07-27
+JP10288,Data Scientist,Rainier Retail Group,"Bellevue, WA",Full-time,Entry,1,83000,102000,6,2026-07-29
+JP10289,Data Scientist,Cascade Analytics,"Seattle, WA",Full-time,Mid,3,,,3,2026-09-25
+JP10290,Data Analyst,Olympic Insurance,"Redmond, WA",Contract,Senior,5,,,9,2026-09-18
+JP10291,Business Intelligence Analyst,Cascade Analytics,Remote,Full-time,Mid,2,86000,105000,5,2026-07-04
+JP10292,Machine Learning Engineer,Northlake Software,"Seattle, WA",Full-time,Entry,1,,,5,2026-08-20
+JP10293,Data Analyst,Ballard Robotics,"Tacoma, WA",Full-time,Senior,6,108000,132000,9,2026-07-20
+JP10294,Data Engineer,Lakeside Biotech,"Seattle, WA",Full-time,Mid,2,,,11,2026-08-19
+JP10295,Data Analyst,Rainier Retail Group,"Seattle, WA",Full-time,Mid,3,87000,106000,6,2026-09-20
+JP10296,Data Scientist,Ballard Robotics,"Kirkland, WA",Full-time,Senior,7,,,6,2026-07-15
+JP10297,Data Scientist,Pioneer Energy,"Kirkland, WA",Full-time,Mid,2,,,1,2026-07-11
+JP10298,Data Analyst,Ballard Robotics,"Seattle, WA",Full-time,Entry,1,87000,107000,7,2026-08-02
+JP10299,Business Intelligence Analyst,Northlake Software,Remote,Full-time,Mid,3,79000,96000,8,2026-09-01
+JP10300,Data Engineer,Rainier Retail Group,"Tacoma, WA",Full-time,Senior,5,142000,174000,5,2026-07-14
+JP10301,Machine Learning Engineer,Olympic Insurance,Remote,full-time,Senior,5,,,2,2026-08-09
+JP10302,Business Intelligence Analyst,Cascade Analytics,"Seattle, WA",Full-time,Mid,3,82000,101000,9,2026-09-11
+JP10303,Software Engineer,Olympic Insurance,"Portland, OR",Full-time,Senior,7,120000,146000,11,2026-09-30
+JP10304,Data Analyst,Summit Edu Tech,Remote,Full-time,Mid,3,,,6,2026-09-14
+JP10305,Machine Learning Engineer,Summit Edu Tech,"Seattle, WA",Full Time,Mid,2,98000,120000,2,2026-09-12
+JP10306,Data Scientist,Emerald City Bank,"Seattle, WA",Full-time,Entry,1,,,6,2026-09-07
+JP10307,Business Intelligence Analyst,Evergreen Health Systems,"Bellevue, WA",Full Time,Entry,1,70000,85000,1,2026-09-24
+JP10308,Business Intelligence Analyst,Harbor Freight Tech,"Seattle, WA",Full-time,Mid,3,,,2,2026-08-03
+JP10309,Data Scientist,Emerald City Bank,"Seattle, WA",full-time,Mid,4,134000,164000,6,2026-08-21
+JP10310,Data Analyst,Summit Edu Tech,Remote,Full-time,Mid,2,71000,87000,5,2026-09-30
+JP10311,Analytics Engineer,Emerald City Bank,Remote,Contract,Mid,4,,,8,2026-07-14
+JP10312,Data Analyst,Olympic Insurance,"Seattle, WA",Full-time,Entry,0,60000,74000,3,2026-08-21
+JP10313,Data Analyst,Cascade Analytics,Remote,Contract,Entry,1,,,6,2026-08-11
+JP10314,Data Analyst,Rainier Retail Group,"Seattle, WA",Full-time,Mid,3,,,3,2026-09-07
+JP10315,Data Scientist,Sound Transit Data Co.,"Tacoma, WA",Full Time,Mid,4,,,5,2026-09-02
+JP10316,Data Engineer,Columbia Media,"Bellevue, WA",Full-time,Lead,10,155000,189000,14,2026-07-25
+JP10317,Business Intelligence Analyst,Columbia Media,"Bellevue, WA",Full Time,Mid,2,73000,89000,4,2026-07-18
+JP10318,Software Engineer,Pioneer Energy,"Seattle, WA",Full-time,Mid,3,156000,190000,7,2026-07-19
+JP10319,Analytics Engineer,Puget Logistics,"Kirkland, WA",full-time,Mid,2,91000,111000,6,2026-07-07
+JP10320,Data Scientist,Rainier Retail Group,"Seattle, WA",Full-time,Mid,3,,,9,2026-09-03
+JP10321,Data Analyst,Pioneer Energy,Remote,Full Time,Mid,3,,,11,2026-08-31
+JP10322,Data Engineer,Harbor Freight Tech,"Redmond, WA",Full-time,Entry,1,104000,127000,7,2026-08-25
+JP10323,Data Engineer,Puget Logistics,"Seattle, WA",Full-time,Mid,4,,,7,2026-07-02
+JP10324,Data Engineer,Columbia Media,"Bellevue, WA",Full-time,Mid,4,128000,156000,7,2026-09-02
+JP10325,Data Engineer,Pioneer Energy,"Seattle, WA",Full-time,Entry,0,86000,106000,3,2026-07-04
+JP10326,Data Scientist,Columbia Media,"Seattle, WA",Full-time,Senior,5,138000,169000,6,2026-07-15
+JP10327,Data Scientist,Ballard Robotics,"Seattle, WA",Full-time,Mid,4,107000,131000,7,2026-09-24
+JP10328,Machine Learning Engineer,Cascade Analytics,"Seattle, WA",Full-time,Mid,2,107000,130000,4,2026-08-10
+JP10329,Data Scientist,Lakeside Biotech,Remote,Full-time,Mid,2,81000,100000,5,2026-09-13
+JP10330,Data Analyst,Emerald City Bank,"Seattle, WA",Full Time,Mid,3,64000,78000,4,2026-09-14
+JP10331,Data Engineer,Emerald City Bank,"Everett, WA",Full-time,Entry,1,,,3,2026-07-22
+JP10332,Machine Learning Engineer,Rainier Retail Group,"Seattle, WA",Full-time,Senior,5,155000,189000,10,2026-08-01
+JP10333,Software Engineer,Puget Logistics,"Redmond, WA",Full Time,Entry,1,92000,113000,5,2026-07-04
+JP10334,Data Analyst,Ballard Robotics,"Everett, WA",Full-time,Entry,1,,,6,2026-08-22
+JP10335,Software Engineer,Olympic Insurance,"Bellevue, WA",Full-time,Mid,2,108000,132000,5,2026-09-16
+JP10336,Data Scientist,Emerald City Bank,"Bellevue, WA",Full-time,Senior,6,138000,169000,13,2026-09-09
+JP10337,Business Intelligence Analyst,Sound Transit Data Co.,"Portland, OR",Full-time,Lead,11,171000,209000,15,2026-09-23
+JP10338,Data Scientist,Rainier Retail Group,"Seattle, WA",Full-time,Mid,3,106000,130000,3,2026-07-23
+JP10339,Analytics Engineer,Summit Edu Tech,"Seattle, WA",Full-time,Senior,7,,,12,2026-07-30
+JP10340,Data Analyst,Olympic Insurance,Remote,Contract,Senior,5,85000,104000,7,2026-07-20
+JP10341,Analytics Engineer,Summit Edu Tech,"Redmond, WA",Full-time,Entry,1,72000,88000,6,2026-07-04
+JP10342,Data Scientist,Capitol Hill Games,"Seattle, WA",Full-time,Senior,6,,,6,2026-07-25
+JP10343,Data Engineer,Ballard Robotics,"Seattle, WA",Contract,Mid,3,53,65,10,2026-08-30
+JP10344,Data Engineer,Cascade Analytics,"Seattle, WA",Full-time,Mid,3,112000,137000,5,2026-08-29
+JP10345,Software Engineer,Capitol Hill Games,"Seattle, WA",Full-time,Mid,2,,,5,2026-08-31
+JP10346,Machine Learning Engineer,Cascade Analytics,"Seattle, WA",Full-time,Mid,2,99000,121000,6,2026-08-14
+JP10347,Data Engineer,Lakeside Biotech,"Seattle, WA",Full-time,Mid,3,134000,164000,2,2026-07-31
+JP10348,Data Engineer,Ballard Robotics,Remote,Full-time,Senior,5,142000,174000,5,2026-08-23
+JP10349,Machine Learning Engineer,Olympic Insurance,"Bellevue, WA",Full-time,Mid,3,,,7,2026-09-14
+JP10350,Data Scientist,Cascade Analytics,"Tacoma, WA",Full Time,Senior,5,,,6,2026-07-29
+JP10351,Data Scientist,Rainier Retail Group,"Bellevue, WA",Full-time,Senior,6,116000,142000,7,2026-08-10
+JP10352,Data Analyst,Pioneer Energy,"Kirkland, WA",Full-time,Mid,4,,,8,2026-09-14
+JP10353,Data Analyst,Northlake Software,"Seattle, WA",Contract,Mid,3,69000,84000,5,2026-07-26
+JP10354,Data Scientist,Ballard Robotics,"Seattle, WA",Full-time,Senior,7,,,6,2026-09-10
+JP10355,Data Analyst,Evergreen Health Systems,"Seattle, WA",Full-time,Mid,3,73000,90000,2,2026-07-18
+JP10356,Data Analyst,Evergreen Health Systems,Remote,full-time,Mid,2,61000,75000,2,2026-08-03
+JP10357,Analytics Engineer,Olympic Insurance,"Seattle, WA",Full-time,Mid,2,94000,115000,2,2026-09-23
+JP10358,Data Analyst,Summit Edu Tech,"Redmond, WA",Full-time,Mid,3,,,4,2026-08-12
+JP10359,Data Analyst,Pioneer Energy,"Bellevue, WA",Full-time,Mid,3,64000,78000,5,2026-07-12
+JP10360,Data Engineer,Cascade Analytics,"Redmond, WA",Full Time,Mid,2,103000,126000,10,2026-07-23
+JP10361,Data Analyst,Northlake Software,Remote,Full-time,Entry,1,69000,85000,7,2026-07-16
+JP10362,Business Intelligence Analyst,Capitol Hill Games,"Seattle, WA",Full-time,Mid,4,106000,130000,8,2026-08-20
+JP10363,Data Scientist,Evergreen Health Systems,"Seattle, WA",Full-time,Senior,8,131000,160000,8,2026-07-06
+JP10364,Machine Learning Engineer,Ballard Robotics,Remote,Full-time,Mid,2,,,6,2026-07-30
+JP10365,Machine Learning Engineer,Emerald City Bank,Remote,Full-time,Mid,4,,,10,2026-09-11
+JP10366,Data Engineer,Harbor Freight Tech,"Seattle, WA",Contract,Mid,3,43,53,8,2026-08-12
+JP10367,Data Engineer,Emerald City Bank,Remote,Full-time,Entry,1,94000,115000,7,2026-09-04
+JP10368,Data Analyst,Emerald City Bank,Remote,Full-time,Senior,6,,,6,2026-07-30
+JP10369,Data Analyst,Ballard Robotics,"Seattle, WA",Part-time,Mid,4,47000,57000,6,2026-07-03
+JP10370,Business Intelligence Analyst,Emerald City Bank,"Bellevue, WA",Full-time,Mid,3,65000,79000,11,2026-09-26
+JP10371,Business Intelligence Analyst,Capitol Hill Games,"Portland, OR",Full-time,Senior,6,,,10,2026-07-15
+JP10372,Data Scientist,Summit Edu Tech,"Tacoma, WA",Part-time,Senior,6,70000,86000,5,2026-09-17
+JP10373,Software Engineer,Capitol Hill Games,"Bellevue, WA",Contract,Entry,1,,,2,2026-09-02
+JP10374,Data Engineer,Ballard Robotics,"Bellevue, WA",Full Time,Entry,1,95000,116000,5,2026-08-26
+JP10375,Machine Learning Engineer,Cascade Analytics,"Redmond, WA",Full-time,Mid,3,,,8,2026-07-02
+JP10376,Data Scientist,Summit Edu Tech,"Seattle, WA",Full Time,Entry,1,77000,94000,4,2026-09-16
+JP10377,Data Analyst,Lakeside Biotech,"Seattle, WA",Contract,Senior,7,,,6,2026-07-13
+JP10378,Machine Learning Engineer,Northlake Software,"Bellevue, WA",Full-time,Mid,3,125000,153000,6,2026-07-26
+JP10379,Data Analyst,Capitol Hill Games,"Portland, OR",Full Time,Senior,6,,,4,2026-08-29
+JP10380,Data Engineer,Puget Logistics,"Bellevue, WA",Full-time,Mid,3,107000,131000,8,2026-09-24
+JP10381,Machine Learning Engineer,Olympic Insurance,"Tacoma, WA",Part-time,Entry,1,,,7,2026-08-11
+JP10382,Data Analyst,Emerald City Bank,"Bellevue, WA",Contract,Mid,3,,,7,2026-08-04
+JP10383,Business Intelligence Analyst,Puget Logistics,Remote,Full Time,Mid,3,64000,78000,5,2026-08-25
+JP10384,Data Analyst,Summit Edu Tech,"Redmond, WA",Full-time,Senior,5,87000,106000,7,2026-08-27
+JP10385,Data Scientist,Lakeside Biotech,"Seattle, WA",Full-time,Lead,9,158000,193000,13,2026-07-24
+JP10386,Analytics Engineer,Emerald City Bank,Remote,Full-time,Mid,3,,,7,2026-08-05
+JP10387,Data Analyst,Olympic Insurance,"Redmond, WA",Full-time,Mid,2,64000,78000,3,2026-07-27
+JP10388,Analytics Engineer,Ballard Robotics,"Kirkland, WA",Full-time,Mid,2,,,13,2026-08-01
+JP10389,Data Analyst,Lakeside Biotech,"Seattle, WA",Full Time,Mid,2,86000,105000,9,2026-07-09
+JP10390,Data Analyst,Cascade Analytics,"Seattle, WA",Full-time,Mid,3,76000,93000,4,2026-07-07
+JP10391,Data Analyst,Capitol Hill Games,Remote,Full-time,Entry,1,,,8,2026-09-12
+JP10392,Analytics Engineer,Pioneer Energy,"Seattle, WA",Full Time,Mid,2,89000,108000,6,2026-09-24
+JP10393,Software Engineer,Ballard Robotics,"Bellevue, WA",Full Time,Entry,1,82000,100000,1,2026-08-01
+JP10394,Data Engineer,Lakeside Biotech,"Seattle, WA",full-time,Mid,3,121000,148000,5,2026-07-10
+JP10395,Data Engineer,Columbia Media,"Seattle, WA",Contract,Senior,5,,,6,2026-07-15
+JP10396,Analytics Engineer,Emerald City Bank,Remote,Full-time,Mid,3,100000,122000,7,2026-08-08
+JP10397,Data Analyst,Rainier Retail Group,"Tacoma, WA",Full Time,Entry,1,70000,85000,4,2026-07-31
+JP10398,Analytics Engineer,Columbia Media,"Bellevue, WA",Full-time,Mid,3,106000,129000,9,2026-07-27
+JP10399,Data Analyst,Capitol Hill Games,"Redmond, WA",Contract,Entry,1,,,4,2026-09-05
+JP10400,Data Scientist,Puget Logistics,"Redmond, WA",Full-time,Mid,3,129000,158000,3,2026-09-17
+JP10401,Data Analyst,Columbia Media,"Seattle, WA",Contract,Entry,0,71000,87000,7,2026-09-09
+JP10402,Data Engineer,Columbia Media,"Seattle, WA",Full-time,Mid,3,96000,118000,6,2026-08-08
+JP10403,Business Intelligence Analyst,Olympic Insurance,"Seattle, WA",Contract,Senior,6,42,51,3,2026-07-04
+JP10404,Data Analyst,Olympic Insurance,"Bellevue, WA",Full-time,Entry,1,60000,74000,2,2026-08-20
+JP10405,Data Scientist,Pioneer Energy,Remote,Full-time,Senior,7,146000,178000,3,2026-09-09
+JP10406,Data Analyst,Harbor Freight Tech,"Bellevue, WA",Full Time,Senior,7,86000,105000,4,2026-09-13
+JP10407,Data Scientist,Pioneer Energy,"Bellevue, WA",Full-time,Senior,7,164000,201000,6,2026-07-11
+JP10408,Data Analyst,Sound Transit Data Co.,"Redmond, WA",Full-time,Mid,3,,,7,2026-07-30
+JP10409,Machine Learning Engineer,Ballard Robotics,"Seattle, WA",Contract,Mid,3,130000,159000,2,2026-07-15
+JP10410,Data Analyst,Ballard Robotics,"Seattle, WA",Full Time,Entry,1,87000,106000,6,2026-07-03
+JP10411,Machine Learning Engineer,Columbia Media,"Bellevue, WA",Full Time,Senior,5,,,6,2026-07-14
+JP10412,Software Engineer,Emerald City Bank,"Seattle, WA",Full-time,Mid,2,132000,161000,3,2026-07-25
+JP10413,Analytics Engineer,Lakeside Biotech,"Tacoma, WA",Full-time,Mid,3,119000,145000,4,2026-07-19
+JP10414,Data Scientist,Summit Edu Tech,Remote,Full-time,Mid,2,99000,121000,3,2026-08-29
+JP10415,Data Analyst,Summit Edu Tech,"Bellevue, WA",Full-time,Senior,6,82000,100000,4,2026-07-06
+JP10416,Analytics Engineer,Cascade Analytics,"Redmond, WA",Full-time,Entry,1,84000,103000,8,2026-09-01
+JP10417,Data Scientist,Sound Transit Data Co.,"Everett, WA",Full-time,Mid,2,88000,107000,4,2026-08-16
+JP10418,Data Engineer,Summit Edu Tech,Remote,Contract,Mid,2,49,60,5,2026-09-07
+JP10419,Data Analyst,Lakeside Biotech,"Seattle, WA",Contract,Lead,9,,,6,2026-08-19
+JP10420,Data Engineer,Olympic Insurance,"Kirkland, WA",Full-time,Mid,2,,,8,2026-07-02
+JP10421,Data Scientist,Cascade Analytics,"Bellevue, WA",Full-time,Mid,2,104000,127000,3,2026-07-16
+JP10422,Data Analyst,Harbor Freight Tech,Remote,Full-time,Mid,2,67000,82000,5,2026-08-29
+JP10423,Machine Learning Engineer,Summit Edu Tech,Remote,Full-time,Mid,3,113000,138000,3,2026-07-07
+JP10424,Analytics Engineer,Ballard Robotics,"Seattle, WA",Contract,Entry,1,,,2,2026-08-03
+JP10425,Data Analyst,Pioneer Energy,"Redmond, WA",Full Time,Mid,4,110000,134000,6,2026-08-09
+JP10426,Data Analyst,Pioneer Energy,"Seattle, WA",Full-time,Entry,1,66000,80000,7,2026-08-29
+JP10427,Data Analyst,Lakeside Biotech,"Seattle, WA",Contract,Senior,5,38,47,3,2026-08-15
+JP10428,Data Analyst,Columbia Media,"Seattle, WA",Full Time,Mid,4,,,3,2026-07-14
+JP10429,Data Analyst,Summit Edu Tech,"Seattle, WA",Contract,Mid,2,,,8,2026-07-28
+JP10430,Data Scientist,Sound Transit Data Co.,"Seattle, WA",Full-time,Mid,3,133000,163000,8,2026-08-20
+JP10431,Business Intelligence Analyst,Cascade Analytics,"Redmond, WA",Contract,Mid,3,,,7,2026-07-14
+JP10432,Business Intelligence Analyst,Harbor Freight Tech,"Seattle, WA",Full-time,Senior,7,,,10,2026-07-07
+JP10433,Data Engineer,Olympic Insurance,"Bellevue, WA",Contract,Senior,6,,,3,2026-07-15
+JP10434,Data Scientist,Pioneer Energy,"Kirkland, WA",Contract,Entry,1,48,59,4,2026-09-25
+JP10435,Data Analyst,Cascade Analytics,"Everett, WA",Full-time,Entry,1,60000,73000,2,2026-09-15
+JP10436,Business Intelligence Analyst,Evergreen Health Systems,"Seattle, WA",Full-time,Entry,1,63000,77000,9,2026-08-07
+JP10437,Data Engineer,Pioneer Energy,"Seattle, WA",Part-time,Entry,1,49000,60000,1,2026-08-29
+JP10438,Business Intelligence Analyst,Ballard Robotics,"Kirkland, WA",Full-time,Mid,2,68000,83000,5,2026-08-03
+JP10439,Machine Learning Engineer,Cascade Analytics,"Bellevue, WA",Full Time,Mid,2,154000,188000,3,2026-08-31
+JP10440,Analytics Engineer,Emerald City Bank,"Seattle, WA",Contract,Mid,2,,,4,2026-08-30
+JP10441,Data Analyst,Emerald City Bank,"Bellevue, WA",Full-time,Mid,4,72000,88000,4,2026-09-14
+JP10442,Analytics Engineer,Rainier Retail Group,Remote,Full-time,Mid,3,119000,146000,7,2026-07-19
+JP10443,Software Engineer,Olympic Insurance,"Tacoma, WA",Full-time,Entry,1,86000,105000,3,2026-07-17
+JP10444,Data Analyst,Puget Logistics,"Bellevue, WA",Full-time,Mid,3,71000,87000,2,2026-07-18
+JP10445,Data Scientist,Harbor Freight Tech,"Redmond, WA",Contract,Lead,11,179000,219000,12,2026-08-28
+JP10446,Business Intelligence Analyst,Capitol Hill Games,"Bellevue, WA",Part-time,Senior,6,39000,48000,6,2026-09-29
+JP10447,Data Scientist,Emerald City Bank,"Kirkland, WA",Full-time,Senior,7,,,11,2026-08-23
+JP10448,Business Intelligence Analyst,Harbor Freight Tech,"Redmond, WA",Contract,Mid,3,27,33,6,2026-08-21
+JP10449,Machine Learning Engineer,Capitol Hill Games,"Redmond, WA",Full-time,Mid,2,,,6,2026-07-14
+JP10450,Software Engineer,Cascade Analytics,"Bellevue, WA",Full Time,Entry,0,,,6,2026-08-29
+JP10451,Data Analyst,Puget Logistics,"Bellevue, WA",Part-time,Entry,1,45000,54000,5,2026-09-25
+JP10452,Business Intelligence Analyst,Rainier Retail Group,"Kirkland, WA",Full-time,Mid,3,72000,88000,4,2026-08-18
+JP10453,Data Scientist,Harbor Freight Tech,"Seattle, WA",Full-time,Entry,1,83000,102000,11,2026-09-21
+JP10454,Data Scientist,Emerald City Bank,"Redmond, WA",Full-time,Mid,2,115000,140000,4,2026-08-01
+JP10455,Data Analyst,Evergreen Health Systems,"Seattle, WA",Full Time,Entry,1,68000,83000,3,2026-09-20
+JP10456,Data Scientist,Evergreen Health Systems,"Bellevue, WA",Full-time,Senior,7,130000,159000,5,2026-09-08
+JP10457,Data Analyst,Capitol Hill Games,"Bellevue, WA",Full-time,Mid,3,,,10,2026-07-20
+JP10458,Business Intelligence Analyst,Sound Transit Data Co.,"Seattle, WA",Full-time,Lead,10,120000,146000,6,2026-07-04
+JP10459,Data Scientist,Emerald City Bank,"Bellevue, WA",full-time,Entry,1,,,5,2026-08-02
+JP10460,Analytics Engineer,Summit Edu Tech,"Seattle, WA",Full-time,Mid,3,87000,107000,7,2026-07-18
+JP10461,Data Analyst,Lakeside Biotech,"Tacoma, WA",Full-time,Entry,1,59000,72000,7,2026-07-25
+JP10462,Data Scientist,Olympic Insurance,"Seattle, WA",Full-time,Mid,3,93000,114000,4,2026-09-30
+JP10463,Analytics Engineer,Northlake Software,Remote,Full-time,Entry,1,72000,87000,4,2026-08-26
+JP10464,Software Engineer,Ballard Robotics,"Portland, OR",Part-time,Mid,4,,,3,2026-08-10
+JP10465,Data Scientist,Ballard Robotics,"Bellevue, WA",Full Time,Mid,2,,,7,2026-09-20
+JP10466,Data Scientist,Rainier Retail Group,"Seattle, WA",Full-time,Mid,2,111000,135000,6,2026-09-21
+JP10467,Data Scientist,Harbor Freight Tech,"Everett, WA",Part-time,Entry,0,48000,59000,5,2026-08-13
+JP10468,Machine Learning Engineer,Pioneer Energy,Remote,Contract,Lead,11,151000,184000,6,2026-07-09
+JP10469,Data Analyst,Columbia Media,"Seattle, WA",Full-time,Senior,7,85000,103000,4,2026-09-28
+JP10470,Data Engineer,Northlake Software,"Bellevue, WA",Contract,Mid,4,,,7,2026-07-27
+JP10471,Software Engineer,Rainier Retail Group,"Seattle, WA",Full-time,Mid,2,103000,126000,4,2026-09-28
+JP10472,Business Intelligence Analyst,Summit Edu Tech,"Seattle, WA",Full-time,Entry,1,64000,79000,6,2026-09-23
+JP10473,Software Engineer,Lakeside Biotech,"Seattle, WA",Full-time,Mid,2,99000,121000,3,2026-08-31
+JP10474,Machine Learning Engineer,Olympic Insurance,"Seattle, WA",Full Time,Senior,5,190000,232000,6,2026-09-08
+JP10475,Data Analyst,Sound Transit Data Co.,Remote,Full-time,Senior,7,100000,122000,6,2026-09-30
+JP10476,Data Analyst,Capitol Hill Games,"Seattle, WA",Contract,Mid,2,,,6,2026-08-17
+JP10477,Data Engineer,Summit Edu Tech,Remote,Full Time,Mid,3,124000,151000,7,2026-08-17
+JP10478,Business Intelligence Analyst,Ballard Robotics,"Bellevue, WA",Part-time,Mid,4,59000,72000,4,2026-07-28
+JP10479,Data Analyst,Capitol Hill Games,Remote,Contract,Mid,2,,,5,2026-07-17
+JP10480,Business Intelligence Analyst,Evergreen Health Systems,"Seattle, WA",Full-time,Mid,3,118000,145000,5,2026-09-25
+JP10481,Business Intelligence Analyst,Summit Edu Tech,"Kirkland, WA",Full-time,Mid,3,,,8,2026-07-29
+JP10482,Data Engineer,Pioneer Energy,Remote,Full-time,Entry,1,,,2,2026-09-27
+JP10483,Data Analyst,Harbor Freight Tech,"Seattle, WA",Full-time,Mid,2,73000,89000,6,2026-08-13
+JP10484,Data Scientist,Evergreen Health Systems,"Kirkland, WA",Contract,Mid,3,,,13,2026-09-26
+JP10485,Data Engineer,Emerald City Bank,"Redmond, WA",Full-time,Mid,2,106000,130000,10,2026-09-01
+JP10486,Data Analyst,Puget Logistics,"Bellevue, WA",Full-time,Senior,5,,,9,2026-08-19
+JP10487,Data Analyst,Northlake Software,Remote,Contract,Mid,3,69000,84000,9,2026-08-22
+JP10488,Data Scientist,Northlake Software,"Bellevue, WA",Full Time,Mid,4,100000,122000,4,2026-07-16
+JP10489,Analytics Engineer,Emerald City Bank,"Redmond, WA",Full-time,Senior,5,96000,117000,8,2026-08-10
+JP10490,Business Intelligence Analyst,Summit Edu Tech,"Seattle, WA",Full Time,Mid,2,91000,111000,5,2026-09-14
+JP10491,Data Engineer,Puget Logistics,"Bellevue, WA",Contract,Senior,6,,,10,2026-07-16
+JP10492,Data Engineer,Summit Edu Tech,"Seattle, WA",Full-time,Mid,4,136000,166000,5,2026-09-07
+JP10493,Data Engineer,Sound Transit Data Co.,"Bellevue, WA",Full-time,Mid,2,103000,126000,4,2026-09-17
+JP10494,Analytics Engineer,Puget Logistics,"Portland, OR",Full-time,Mid,2,88000,107000,7,2026-08-11
+JP10495,Data Engineer,Lakeside Biotech,Remote,Full-time,Senior,8,160000,196000,5,2026-09-06
+JP10496,Data Analyst,Cascade Analytics,"Bellevue, WA",Full Time,Entry,1,59000,72000,11,2026-07-09
+JP10497,Data Scientist,Lakeside Biotech,"Seattle, WA",Contract,Senior,7,,,9,2026-07-30
+JP10498,Business Intelligence Analyst,Cascade Analytics,"Seattle, WA",Contract,Mid,2,36,44,5,2026-08-02
+JP10499,Data Analyst,Olympic Insurance,"Seattle, WA",Full-time,Senior,5,70000,86000,4,2026-08-28
+JP10500,Software Engineer,Sound Transit Data Co.,Remote,Full-time,Mid,2,84000,102000,6,2026-07-22
+JP10501,Data Analyst,Pioneer Energy,"Portland, OR",Part-time,Senior,6,57000,70000,7,2026-07-29
+JP10502,Data Analyst,Rainier Retail Group,"Everett, WA",Full-time,Mid,3,83000,101000,8,2026-07-29
+JP10503,Data Analyst,Lakeside Biotech,"Redmond, WA",Full-time,Mid,2,81000,99000,7,2026-08-03
+JP10504,Data Analyst,Emerald City Bank,"Seattle, WA",Contract,Entry,1,76000,93000,6,2026-09-07
+JP10505,Data Engineer,Northlake Software,Remote,Full-time,Entry,1,87000,107000,4,2026-09-14
+JP10506,Analytics Engineer,Olympic Insurance,Remote,Full-time,Lead,9,,,6,2026-08-13
+JP10507,Data Scientist,Ballard Robotics,"Seattle, WA",Contract,Mid,4,,,6,2026-07-03
+JP10508,Data Analyst,Puget Logistics,"Seattle, WA",Full-time,Entry,0,51000,63000,2,2026-09-11
+JP10509,Data Analyst,Lakeside Biotech,Remote,Full-time,Mid,3,76000,93000,8,2026-09-14
+JP10510,Analytics Engineer,Capitol Hill Games,"Tacoma, WA",Full-time,Mid,3,128000,156000,10,2026-08-08
+JP10511,Data Engineer,Olympic Insurance,"Redmond, WA",Full-time,Mid,2,101000,123000,9,2026-08-04
+JP10512,Data Scientist,Evergreen Health Systems,"Seattle, WA",full-time,Senior,5,116000,141000,8,2026-09-22
+JP10513,Machine Learning Engineer,Columbia Media,"Seattle, WA",Full-time,Mid,4,,,7,2026-09-16
+JP10514,Analytics Engineer,Pioneer Energy,"Everett, WA",Full-time,Mid,2,105000,128000,6,2026-08-31
+JP10515,Analytics Engineer,Capitol Hill Games,"Seattle, WA",Full-time,Senior,5,109000,133000,7,2026-07-24
+JP10516,Data Analyst,Puget Logistics,"Bellevue, WA",full-time,Senior,5,106000,129000,8,2026-09-13
+JP10517,Data Scientist,Puget Logistics,"Portland, OR",Full-time,Mid,4,137000,167000,9,2026-07-20
+JP10518,Business Intelligence Analyst,Ballard Robotics,Remote,Full-time,Mid,3,77000,94000,6,2026-07-13
+JP10519,Data Scientist,Northlake Software,Remote,Contract,Mid,4,,,8,2026-07-24
+JP10520,Data Engineer,Olympic Insurance,"Bellevue, WA",Full-time,Mid,2,100000,122000,4,2026-09-07
+JP10521,Data Analyst,Summit Edu Tech,"Everett, WA",Full-time,Entry,1,72000,88000,8,2026-07-09
+JP10522,Data Analyst,Ballard Robotics,"Seattle, WA",Full-time,Mid,2,80000,98000,7,2026-08-29
+JP10523,Data Engineer,Ballard Robotics,"Redmond, WA",Full Time,Entry,1,73000,90000,3,2026-09-26
+JP10524,Data Scientist,Puget Logistics,"Seattle, WA",Full-time,Senior,5,97000,119000,1,2026-07-07
+JP10525,Data Scientist,Northlake Software,Remote,Full-time,Senior,7,161000,197000,8,2026-09-26
+JP10526,Data Scientist,Harbor Freight Tech,"Seattle, WA",Full-time,Senior,5,,,9,2026-07-12
+JP10527,Data Scientist,Summit Edu Tech,"Tacoma, WA",Full-time,Lead,10,197000,241000,9,2026-07-22
+JP10528,Data Analyst,Puget Logistics,"Seattle, WA",Part-time,Senior,7,63000,77000,7,2026-09-30
+JP10529,Machine Learning Engineer,Emerald City Bank,"Redmond, WA",Full-time,Mid,2,146000,179000,3,2026-07-21
+JP10530,Business Intelligence Analyst,Summit Edu Tech,"Seattle, WA",Full-time,Mid,3,,,3,2026-08-22
+JP10531,Data Engineer,Summit Edu Tech,"Kirkland, WA",Full-time,Senior,7,127000,155000,10,2026-09-10
+JP10532,Data Scientist,Emerald City Bank,"Tacoma, WA",Full-time,Mid,2,100000,122000,8,2026-09-02
+JP10533,Data Analyst,Northlake Software,Remote,Contract,Mid,3,35,42,3,2026-09-30
+JP10534,Data Analyst,Ballard Robotics,"Kirkland, WA",Full-time,Entry,1,76000,92000,6,2026-07-19
+JP10535,Business Intelligence Analyst,Evergreen Health Systems,"Seattle, WA",Contract,Mid,3,,,6,2026-08-10
+JP10536,Software Engineer,Emerald City Bank,"Seattle, WA",full-time,Mid,4,,,9,2026-07-12
+JP10537,Data Engineer,Puget Logistics,"Bellevue, WA",Full-time,Entry,0,94000,115000,8,2026-09-06
+JP10538,Data Scientist,Olympic Insurance,"Seattle, WA",Full-time,Mid,4,,,4,2026-07-06
+JP10539,Data Analyst,Ballard Robotics,Remote,Contract,Senior,8,107000,131000,3,2026-07-28
+JP10540,Analytics Engineer,Cascade Analytics,"Seattle, WA",Full-time,Senior,5,109000,133000,6,2026-08-19
+JP10541,Analytics Engineer,Puget Logistics,"Seattle, WA",Contract,Lead,10,,,6,2026-08-15
+JP10542,Business Intelligence Analyst,Summit Edu Tech,"Seattle, WA",Full-time,Senior,6,82000,100000,8,2026-09-03
+JP10543,Data Analyst,Rainier Retail Group,"Everett, WA",Full-time,Mid,2,66000,80000,3,2026-09-10
+JP10544,Analytics Engineer,Lakeside Biotech,"Redmond, WA",full-time,Mid,4,152000,186000,9,2026-08-15
+JP10545,Data Analyst,Olympic Insurance,"Seattle, WA",Full-time,Lead,10,186200,226100,8,2026-08-27
+JP10546,Machine Learning Engineer,Rainier Retail Group,Remote,Full-time,Mid,2,130000,158000,3,2026-08-27
+JP10547,Business Intelligence Analyst,Lakeside Biotech,"Seattle, WA",Full-time,Mid,4,84000,103000,6,2026-09-17
+JP10548,Business Intelligence Analyst,Harbor Freight Tech,"Seattle, WA",Full-time,Mid,2,58000,71000,5,2026-09-22
+JP10549,Data Analyst,Olympic Insurance,Remote,Full-time,Mid,3,57000,70000,5,2026-09-13
+JP10550,Data Scientist,Emerald City Bank,"Seattle, WA",Full Time,Lead,9,133000,162000,7,2026-09-02
+JP10551,Business Intelligence Analyst,Summit Edu Tech,"Tacoma, WA",Full-time,Entry,1,80000,97000,4,2026-08-12
+JP10552,Business Intelligence Analyst,Summit Edu Tech,"Redmond, WA",Contract,Mid,4,39,49,8,2026-09-26
+JP10553,Analytics Engineer,Pioneer Energy,"Bellevue, WA",Full-time,Mid,2,108000,132000,5,2026-08-23
+JP10554,Analytics Engineer,Ballard Robotics,Remote,Full-time,Entry,1,85000,104000,9,2026-09-15
+JP10555,Data Analyst,Olympic Insurance,"Seattle, WA",Full-time,Entry,0,70000,86000,7,2026-07-07
+JP10556,Data Analyst,Emerald City Bank,"Seattle, WA",Full-time,Mid,4,74000,91000,4,2026-08-25
+JP10557,Data Scientist,Rainier Retail Group,Remote,Full Time,Entry,1,85000,104000,4,2026-08-22
+JP10558,Data Engineer,Capitol Hill Games,"Seattle, WA",Full-time,Senior,5,123000,150000,8,2026-08-06
+JP10559,Machine Learning Engineer,Evergreen Health Systems,"Tacoma, WA",Contract,Mid,4,,,9,2026-08-31
+JP10560,Data Analyst,Sound Transit Data Co.,"Kirkland, WA",Full-time,Entry,1,86000,105000,11,2026-08-02
+JP10561,Data Scientist,Rainier Retail Group,"Seattle, WA",Contract,Mid,2,,,8,2026-08-25
+JP10562,Data Analyst,Capitol Hill Games,"Seattle, WA",Full-time,Entry,1,,,7,2026-09-24
+JP10563,Data Analyst,Olympic Insurance,"Redmond, WA",Full Time,Senior,5,,,7,2026-08-06
+JP10564,Software Engineer,Sound Transit Data Co.,Remote,Full-time,Lead,11,,,12,2026-07-05
+JP10565,Machine Learning Engineer,Ballard Robotics,"Tacoma, WA",Full-time,Mid,3,,,4,2026-07-17
+JP10566,Data Scientist,Northlake Software,"Tacoma, WA",Full-time,Mid,3,108000,132000,4,2026-09-18
+JP10567,Data Scientist,Pioneer Energy,"Bellevue, WA",Full-time,Entry,1,78000,96000,6,2026-09-22
+JP10568,Data Analyst,Lakeside Biotech,"Seattle, WA",Full-time,Senior,6,84000,103000,10,2026-09-19
+JP10569,Data Analyst,Emerald City Bank,"Bellevue, WA",Full-time,Entry,1,61000,75000,5,2026-08-19
+JP10570,Data Analyst,Pioneer Energy,"Portland, OR",Full-time,Mid,4,90000,110000,2,2026-07-26
+JP10571,Data Analyst,Sound Transit Data Co.,"Seattle, WA",Full-time,Mid,2,81000,99000,5,2026-07-21
+JP10572,Data Scientist,Puget Logistics,Remote,Part-time,Entry,0,,,4,2026-08-15
+JP10573,Data Engineer,Rainier Retail Group,Remote,Full-time,Mid,2,74000,91000,5,2026-08-22
+JP10574,Machine Learning Engineer,Northlake Software,"Seattle, WA",Full-time,Entry,1,112000,137000,5,2026-09-22
+JP10575,Machine Learning Engineer,Ballard Robotics,"Kirkland, WA",Full-time,Mid,3,158000,193000,7,2026-08-11
+JP10576,Data Scientist,Cascade Analytics,Remote,Full-time,Senior,5,122000,149000,6,2026-09-06
+JP10577,Data Engineer,Puget Logistics,Remote,Full-time,Mid,2,106000,130000,2,2026-09-21
+JP10578,Analytics Engineer,Columbia Media,"Seattle, WA",Contract,Entry,1,,,1,2026-08-05
+JP10579,Data Scientist,Summit Edu Tech,Remote,Contract,Mid,4,102000,125000,1,2026-08-15
+JP10580,Machine Learning Engineer,Summit Edu Tech,"Seattle, WA",Full-time,Senior,7,147000,179000,5,2026-09-06
+JP10581,Data Scientist,Evergreen Health Systems,"Seattle, WA",Contract,Entry,1,43,53,4,2026-08-22
+JP10582,Data Engineer,Olympic Insurance,"Bellevue, WA",Full-time,Mid,2,100000,123000,10,2026-09-02
+JP10583,Data Analyst,Evergreen Health Systems,"Tacoma, WA",Full-time,Mid,3,,,6,2026-07-17
+JP10584,Data Engineer,Columbia Media,Remote,Full-time,Entry,0,101000,123000,6,2026-08-17
+JP10585,Machine Learning Engineer,Capitol Hill Games,"Seattle, WA",Full Time,Senior,5,,,11,2026-07-30
+JP10586,Business Intelligence Analyst,Lakeside Biotech,Remote,Full-time,Senior,6,,,8,2026-07-30
+JP10587,Data Scientist,Puget Logistics,"Everett, WA",Full-time,Entry,1,87000,106000,4,2026-09-17
+JP10588,Data Engineer,Pioneer Energy,Remote,Full-time,Entry,0,98000,119000,6,2026-07-15
+JP10589,Data Scientist,Pioneer Energy,"Bellevue, WA",Full-time,Senior,5,,,8,2026-08-26
+JP10590,Data Analyst,Evergreen Health Systems,"Redmond, WA",Full-time,Entry,0,,,6,2026-07-30
+JP10591,Business Intelligence Analyst,Lakeside Biotech,"Bellevue, WA",Full-time,Entry,1,,,9,2026-08-05
+JP10592,Data Scientist,Emerald City Bank,"Seattle, WA",Contract,Entry,0,,,4,2026-08-14
+JP10593,Business Intelligence Analyst,Summit Edu Tech,Remote,Contract,Mid,2,,,5,2026-08-27
+JP10594,Analytics Engineer,Harbor Freight Tech,"Redmond, WA",Full Time,Senior,6,,,6,2026-09-18
+JP10595,Machine Learning Engineer,Cascade Analytics,"Redmond, WA",Full-time,Entry,1,167000,205000,5,2026-07-17
+JP10596,Data Scientist,Olympic Insurance,"Bellevue, WA",Full-time,Lead,9,153000,187000,9,2026-07-26
+JP10597,Business Intelligence Analyst,Emerald City Bank,"Redmond, WA",Full-time,Mid,4,86000,105000,4,2026-08-05
+JP10598,Data Scientist,Evergreen Health Systems,"Seattle, WA",Full-time,Entry,0,106000,130000,2,2026-09-06
+JP10599,Data Engineer,Cascade Analytics,Remote,Full-time,Mid,3,89000,109000,9,2026-08-28
+JP10600,Data Scientist,Puget Logistics,"Redmond, WA",Full-time,Mid,2,91000,111000,5,2026-07-02
+JP10601,Data Engineer,Lakeside Biotech,Remote,Full-time,Mid,2,109000,133000,6,2026-08-20
+JP10602,Data Engineer,Capitol Hill Games,"Tacoma, WA",Full-time,Mid,4,146000,179000,3,2026-07-31
+JP10603,Business Intelligence Analyst,Puget Logistics,"Redmond, WA",Contract,Entry,0,29,36,4,2026-08-29
+JP10604,Machine Learning Engineer,Harbor Freight Tech,"Seattle, WA",Full-time,Mid,3,117000,143000,6,2026-08-09
+JP10605,Data Analyst,Capitol Hill Games,Remote,Contract,Senior,7,68000,84000,4,2026-08-08
+JP10606,Machine Learning Engineer,Ballard Robotics,"Seattle, WA",Full-time,Entry,1,126000,154000,7,2026-09-25
+JP10607,Business Intelligence Analyst,Northlake Software,Remote,Full-time,Senior,5,83000,101000,3,2026-09-14
+JP10608,Machine Learning Engineer,Evergreen Health Systems,"Portland, OR",Full-time,Mid,4,144000,175000,6,2026-07-06
+JP10609,Data Scientist,Capitol Hill Games,"Seattle, WA",Full Time,Mid,2,88000,108000,5,2026-07-02
+JP10610,Data Engineer,Puget Logistics,"Redmond, WA",Full-time,Senior,6,122000,149000,5,2026-07-17
+JP10611,Data Analyst,Harbor Freight Tech,"Seattle, WA",Full Time,Entry,0,52000,64000,4,2026-07-19
+JP10612,Business Intelligence Analyst,Cascade Analytics,"Seattle, WA",Full-time,Mid,3,85000,104000,11,2026-08-09
+JP10613,Business Intelligence Analyst,Emerald City Bank,"Seattle, WA",Contract,Senior,5,63,77,7,2026-07-24
+JP10614,Business Intelligence Analyst,Harbor Freight Tech,"Seattle, WA",Full-time,Senior,5,79000,96000,7,2026-08-02
+JP10615,Business Intelligence Analyst,Harbor Freight Tech,"Seattle, WA",Full Time,Mid,4,,,10,2026-07-28
+JP10616,Business Intelligence Analyst,Northlake Software,"Kirkland, WA",Contract,Entry,1,,,6,2026-07-15
+JP10617,Software Engineer,Northlake Software,"Redmond, WA",Full-time,Senior,6,104000,127000,5,2026-07-22
+JP10618,Data Scientist,Lakeside Biotech,"Kirkland, WA",Full-time,Mid,2,114000,139000,3,2026-09-18
+JP10619,Business Intelligence Analyst,Summit Edu Tech,"Everett, WA",Contract,Senior,5,,,2,2026-07-07
+JP10620,Data Engineer,Pioneer Energy,"Seattle, WA",Full-time,Mid,2,112000,137000,2,2026-07-30
+JP10621,Data Scientist,Olympic Insurance,"Seattle, WA",Contract,Mid,2,,,8,2026-07-29
+JP10622,Data Analyst,Puget Logistics,"Tacoma, WA",Contract,Mid,4,36,44,8,2026-09-15
+JP10623,Data Analyst,Rainier Retail Group,"Seattle, WA",Full-time,Mid,2,60000,74000,4,2026-09-27
+JP10624,Data Engineer,Cascade Analytics,Remote,Full-time,Senior,6,124000,151000,3,2026-09-01
+JP10625,Data Analyst,Sound Transit Data Co.,"Bellevue, WA",Full-time,Mid,3,67000,82000,6,2026-08-05
+JP10626,Data Scientist,Cascade Analytics,"Seattle, WA",Contract,Entry,0,,,3,2026-08-12
+JP10627,Machine Learning Engineer,Olympic Insurance,"Bellevue, WA",Full-time,Mid,2,99000,121000,9,2026-08-27
+JP10628,Business Intelligence Analyst,Olympic Insurance,"Everett, WA",Full-time,Mid,4,105000,128000,6,2026-09-13
+JP10629,Data Scientist,Sound Transit Data Co.,"Seattle, WA",Full-time,Senior,5,,,4,2026-09-07
+JP10630,Business Intelligence Analyst,Summit Edu Tech,Remote,Full-time,Lead,10,115000,140000,12,2026-07-02
+JP10631,Data Scientist,Cascade Analytics,Remote,Full Time,Mid,2,90000,110000,8,2026-09-10
+JP10632,Software Engineer,Northlake Software,"Everett, WA",Contract,Mid,2,94000,115000,3,2026-07-11
+JP10633,Data Analyst,Cascade Analytics,"Portland, OR",Full Time,Mid,2,91000,111000,6,2026-09-13
+JP10634,Data Engineer,Northlake Software,"Seattle, WA",Full-time,Entry,1,,,8,2026-08-13
+JP10635,Software Engineer,Lakeside Biotech,Remote,Full-time,Mid,3,131000,160000,11,2026-08-11
+JP10636,Data Scientist,Rainier Retail Group,"Bellevue, WA",Part-time,Mid,3,51000,63000,5,2026-08-14
+JP10637,Data Scientist,Rainier Retail Group,"Kirkland, WA",Full-time,Mid,4,,,5,2026-08-17
+JP10638,Data Analyst,Summit Edu Tech,"Seattle, WA",Contract,Entry,1,,,9,2026-08-21
+JP10639,Data Analyst,Rainier Retail Group,"Kirkland, WA",Full Time,Senior,5,73000,89000,13,2026-08-30
+JP10640,Data Scientist,Ballard Robotics,"Kirkland, WA",Contract,Mid,2,,,2,2026-07-19
+JP10641,Machine Learning Engineer,Lakeside Biotech,Remote,full-time,Senior,8,195000,239000,6,2026-07-24
+JP10642,Business Intelligence Analyst,Harbor Freight Tech,Remote,full-time,Mid,4,62000,76000,8,2026-09-30
+JP10643,Data Scientist,Harbor Freight Tech,"Seattle, WA",Full-time,Senior,5,,,3,2026-08-07
+JP10644,Data Engineer,Columbia Media,"Redmond, WA",Contract,Mid,4,121000,148000,4,2026-07-28
+JP10645,Data Scientist,Columbia Media,"Seattle, WA",Contract,Mid,4,57,70,4,2026-08-02
+JP10646,Data Scientist,Summit Edu Tech,"Tacoma, WA",Contract,Mid,2,103000,126000,5,2026-09-29
+JP10647,Business Intelligence Analyst,Columbia Media,"Seattle, WA",Full-time,Entry,1,,,3,2026-08-12
+JP10648,Data Analyst,Emerald City Bank,"Kirkland, WA",Full-time,Mid,3,78000,95000,7,2026-08-23
+JP10649,Data Analyst,Harbor Freight Tech,"Portland, OR",Full-time,Mid,2,71000,87000,6,2026-09-16
+JP10650,Business Intelligence Analyst,Rainier Retail Group,Remote,Full-time,Senior,5,102000,124000,3,2026-09-13
+JP10651,Business Intelligence Analyst,Capitol Hill Games,"Seattle, WA",Full-time,Mid,3,89000,109000,5,2026-07-29
+JP10652,Data Engineer,Harbor Freight Tech,Remote,Full-time,Senior,5,109000,133000,5,2026-07-14
+JP10653,Data Engineer,Puget Logistics,"Bellevue, WA",Full Time,Senior,5,,,5,2026-08-24
+JP10654,Machine Learning Engineer,Columbia Media,"Seattle, WA",Full-time,Mid,3,131000,160000,8,2026-07-30
+JP10655,Data Engineer,Cascade Analytics,"Bellevue, WA",Full Time,Entry,1,86000,105000,5,2026-09-13
+JP10656,Data Analyst,Puget Logistics,"Tacoma, WA",Full-time,Lead,9,88000,108000,5,2026-08-10
+JP10657,Data Engineer,Columbia Media,"Bellevue, WA",Part-time,Senior,5,,,9,2026-09-25
+JP10658,Software Engineer,Rainier Retail Group,"Bellevue, WA",Contract,Mid,3,,,3,2026-09-06
+JP10659,Business Intelligence Analyst,Northlake Software,"Everett, WA",Contract,Mid,2,,,9,2026-08-25
+JP10660,Data Analyst,Puget Logistics,"Seattle, WA",Full-time,Senior,6,80000,98000,6,2026-07-02
+JP10661,Data Scientist,Olympic Insurance,"Seattle, WA",Full-time,Entry,1,70000,85000,5,2026-08-11
+JP10662,Data Scientist,Sound Transit Data Co.,"Everett, WA",Contract,Entry,0,,,5,2026-09-23
+JP10663,Data Engineer,Columbia Media,"Tacoma, WA",full-time,Entry,1,128000,157000,3,2026-09-05
+JP10664,Data Engineer,Ballard Robotics,"Seattle, WA",Full-time,Mid,2,95000,116000,6,2026-08-25
+JP10665,Data Scientist,Columbia Media,"Seattle, WA",Contract,Mid,2,128000,157000,5,2026-08-10
+JP10666,Analytics Engineer,Sound Transit Data Co.,Remote,Contract,Mid,3,,,6,2026-07-10
+JP10667,Data Analyst,Summit Edu Tech,"Seattle, WA",Full-time,Mid,2,,,5,2026-09-09
+JP10668,Data Engineer,Evergreen Health Systems,Remote,Full-time,Mid,4,107000,131000,7,2026-07-30
+JP10669,Machine Learning Engineer,Olympic Insurance,"Portland, OR",Contract,Lead,10,,,9,2026-08-28
+JP10670,Data Scientist,Summit Edu Tech,"Seattle, WA",Full-time,Mid,3,119000,145000,6,2026-09-20
+JP10671,Data Engineer,Ballard Robotics,"Seattle, WA",Full-time,Entry,1,101000,123000,11,2026-08-27
+JP10672,Data Analyst,Ballard Robotics,"Everett, WA",Full-time,Senior,7,103000,126000,7,2026-09-28
+JP10673,Data Engineer,Emerald City Bank,"Bellevue, WA",Contract,Senior,5,,,6,2026-09-04
+JP10674,Data Scientist,Cascade Analytics,Remote,Full-time,Senior,6,135000,165000,15,2026-07-01
+JP10675,Data Scientist,Northlake Software,"Redmond, WA",Full-time,Senior,8,138000,169000,5,2026-08-09
+JP10676,Machine Learning Engineer,Olympic Insurance,"Kirkland, WA",Full-time,Senior,8,144000,176000,5,2026-07-19
+JP10677,Data Analyst,Sound Transit Data Co.,"Seattle, WA",Contract,Senior,6,84000,103000,7,2026-08-23
+JP10678,Data Analyst,Emerald City Bank,Remote,Full-time,Entry,1,68000,83000,10,2026-09-06
+JP10679,Data Engineer,Ballard Robotics,"Bellevue, WA",Full-time,Entry,1,,,6,2026-09-07
+JP10680,Software Engineer,Puget Logistics,Remote,Full-time,Lead,11,,,12,2026-07-03
+JP10681,Data Analyst,Rainier Retail Group,"Everett, WA",Full-time,Mid,2,66000,80000,3,2026-09-10
+JP10682,Analytics Engineer,Sound Transit Data Co.,Remote,Part-time,Senior,5,73000,89000,6,2026-08-05
+JP10683,Data Scientist,Pioneer Energy,Remote,Full-time,Mid,4,118000,145000,4,2026-09-28
+JP10684,Data Scientist,Emerald City Bank,"Seattle, WA",Full-time,Mid,3,102000,124000,5,2026-07-07
+JP10685,Data Engineer,Sound Transit Data Co.,"Seattle, WA",Full-time,Mid,2,94000,114000,5,2026-08-03
+JP10686,Business Intelligence Analyst,Rainier Retail Group,"Seattle, WA",Full-time,Senior,5,63000,77000,8,2026-07-17
+JP10687,Data Engineer,Pioneer Energy,"Everett, WA",Full-time,Senior,6,,,8,2026-07-20
+JP10688,Data Scientist,Lakeside Biotech,Remote,Full-time,Entry,1,,,4,2026-09-01
+JP10689,Data Analyst,Lakeside Biotech,"Redmond, WA",Full-time,Senior,6,73000,89000,3,2026-09-13
+JP10690,Data Scientist,Emerald City Bank,"Seattle, WA",Full Time,Mid,2,110000,134000,8,2026-08-20
+JP10691,Analytics Engineer,Columbia Media,"Seattle, WA",Full-time,Mid,3,96000,118000,3,2026-07-28
+JP10692,Machine Learning Engineer,Northlake Software,"Bellevue, WA",Full-time,Senior,5,109000,133000,1,2026-07-15
+JP10693,Data Engineer,Emerald City Bank,"Kirkland, WA",Full-time,Mid,3,81000,99000,3,2026-07-31
+JP10694,Data Engineer,Rainier Retail Group,"Seattle, WA",Contract,Mid,2,,,7,2026-08-31
+JP10695,Machine Learning Engineer,Puget Logistics,"Portland, OR",Full-time,Senior,7,,,5,2026-09-09
+JP10696,Data Scientist,Rainier Retail Group,"Kirkland, WA",Full-time,Entry,1,105000,129000,5,2026-09-12
+JP10697,Data Engineer,Evergreen Health Systems,Remote,Full-time,Mid,2,117000,144000,7,2026-09-09
+JP10698,Data Engineer,Capitol Hill Games,"Portland, OR",Full-time,Mid,2,105000,128000,2,2026-07-08
+JP10699,Data Scientist,Rainier Retail Group,"Bellevue, WA",Full-time,Mid,3,111000,136000,5,2026-09-26
+JP10700,Software Engineer,Lakeside Biotech,"Bellevue, WA",Part-time,Mid,2,45000,55000,6,2026-08-16
+JP10701,Business Intelligence Analyst,Puget Logistics,Remote,Full Time,Entry,1,69000,85000,5,2026-09-28
+JP10702,Data Analyst,Northlake Software,"Redmond, WA",Contract,Entry,1,,,11,2026-07-24
+JP10703,Business Intelligence Analyst,Emerald City Bank,"Seattle, WA",Full-time,Mid,3,103000,126000,5,2026-08-13
+JP10704,Business Intelligence Analyst,Cascade Analytics,"Tacoma, WA",Full Time,Entry,0,53000,65000,7,2026-07-17
+JP10705,Data Analyst,Olympic Insurance,Remote,Contract,Mid,3,33,40,7,2026-07-19
+JP10706,Data Scientist,Olympic Insurance,"Redmond, WA",Full-time,Entry,1,88000,108000,5,2026-07-29
+JP10707,Business Intelligence Analyst,Harbor Freight Tech,"Kirkland, WA",Full-time,Senior,6,70000,85000,4,2026-07-22
+JP10708,Data Scientist,Northlake Software,"Tacoma, WA",Full-time,Senior,6,121000,148000,5,2026-07-28
+JP10709,Data Engineer,Sound Transit Data Co.,"Seattle, WA",Full-time,Entry,1,107000,131000,6,2026-08-15
+JP10710,Data Analyst,Pioneer Energy,"Bellevue, WA",Full-time,Mid,3,64000,78000,5,2026-07-12
+JP10711,Data Scientist,Capitol Hill Games,"Seattle, WA",Full-time,Mid,4,95000,116000,5,2026-09-08
+JP10712,Data Engineer,Cascade Analytics,"Portland, OR",Full-time,Mid,3,116000,142000,8,2026-07-07
+JP10713,Data Analyst,Harbor Freight Tech,"Bellevue, WA",Full-time,Entry,1,62000,76000,2,2026-07-22
+JP10714,Machine Learning Engineer,Rainier Retail Group,"Tacoma, WA",Full-time,Entry,1,140000,171000,2,2026-08-13
+JP10715,Data Engineer,Pioneer Energy,"Bellevue, WA",Full-time,Senior,7,107000,131000,4,2026-09-06
+JP10716,Data Analyst,Rainier Retail Group,"Seattle, WA",full-time,Senior,7,77000,94000,5,2026-09-01
+JP10717,Business Intelligence Analyst,Puget Logistics,Remote,Full Time,Mid,3,,,6,2026-07-11
+JP10718,Business Intelligence Analyst,Harbor Freight Tech,Remote,Full-time,Senior,5,,,6,2026-08-16
+JP10719,Business Intelligence Analyst,Columbia Media,"Seattle, WA",Full-time,Mid,3,85000,104000,7,2026-09-12
+JP10720,Data Engineer,Cascade Analytics,Remote,Full-time,Mid,2,130000,159000,2,2026-09-09
+JP10721,Software Engineer,Northlake Software,"Redmond, WA",Full-time,Senior,6,113000,138000,6,2026-09-24
+JP10722,Machine Learning Engineer,Ballard Robotics,"Seattle, WA",Full-time,Mid,3,,,5,2026-09-09
+JP10723,Analytics Engineer,Olympic Insurance,"Seattle, WA",Full-time,Entry,1,79000,97000,10,2026-09-02
+JP10724,Data Engineer,Pioneer Energy,Remote,Full-time,Entry,1,105000,129000,6,2026-08-14
+JP10725,Business Intelligence Analyst,Emerald City Bank,"Kirkland, WA",Full-time,Mid,3,,,4,2026-07-09
+JP10726,Analytics Engineer,Cascade Analytics,Remote,Contract,Mid,4,,,8,2026-08-31
+JP10727,Analytics Engineer,Harbor Freight Tech,Remote,Full-time,Mid,4,104000,127000,6,2026-09-01
+JP10728,Data Analyst,Emerald City Bank,"Bellevue, WA",Full-time,Lead,13,139000,170000,7,2026-08-30
+JP10729,Data Analyst,Cascade Analytics,"Everett, WA",Full-time,Mid,4,62000,76000,5,2026-08-11
+JP10730,Business Intelligence Analyst,Olympic Insurance,Remote,Full Time,Entry,1,70000,86000,2,2026-08-28
+JP10731,Business Intelligence Analyst,Ballard Robotics,"Bellevue, WA",Full-time,Mid,2,,,8,2026-08-15
+JP10732,Data Analyst,Emerald City Bank,"Redmond, WA",Full-time,Senior,7,81000,99000,4,2026-09-02
+JP10733,Analytics Engineer,Harbor Freight Tech,Remote,Full-time,Mid,2,98000,119000,1,2026-08-31
+JP10734,Data Engineer,Harbor Freight Tech,"Bellevue, WA",Full-time,Senior,5,127000,155000,5,2026-08-25
+JP10735,Data Engineer,Ballard Robotics,Remote,Contract,Senior,8,62,76,7,2026-07-06
+JP10736,Data Analyst,Evergreen Health Systems,"Bellevue, WA",Part-time,Senior,7,,,5,2026-09-15
+JP10737,Business Intelligence Analyst,Lakeside Biotech,"Bellevue, WA",Full-time,Senior,6,91000,111000,3,2026-08-22
+JP10738,Machine Learning Engineer,Ballard Robotics,"Portland, OR",Full-time,Mid,2,,,13,2026-08-31
+JP10739,Data Scientist,Sound Transit Data Co.,Remote,Full Time,Mid,2,101000,123000,5,2026-08-23
+JP10740,Business Intelligence Analyst,Summit Edu Tech,Remote,Full-time,Senior,5,90000,110000,4,2026-08-12
+JP10741,Software Engineer,Summit Edu Tech,"Everett, WA",Contract,Mid,4,,,4,2026-07-13
+JP10742,Data Analyst,Pioneer Energy,"Bellevue, WA",Full-time,Mid,3,,,4,2026-07-29
+JP10743,Data Scientist,Lakeside Biotech,"Portland, OR",Full-time,Entry,1,,,6,2026-07-28
+JP10744,Software Engineer,Northlake Software,"Bellevue, WA",Full-time,Mid,4,,,6,2026-07-31
+JP10745,Data Analyst,Evergreen Health Systems,"Seattle, WA",Full Time,Mid,3,69000,84000,8,2026-07-02
+JP10746,Data Analyst,Ballard Robotics,"Seattle, WA",Contract,Mid,2,,,2,2026-09-30
+JP10747,Data Scientist,Harbor Freight Tech,"Portland, OR",Part-time,Mid,3,78000,96000,7,2026-09-01
+JP10748,Analytics Engineer,Capitol Hill Games,"Kirkland, WA",Contract,Mid,4,,,4,2026-07-24
+JP10749,Data Scientist,Cascade Analytics,"Portland, OR",Full Time,Mid,2,93000,114000,3,2026-09-27
+JP10750,Software Engineer,Pioneer Energy,Remote,Full-time,Mid,3,91000,111000,6,2026-08-21
+JP10751,Data Scientist,Puget Logistics,"Seattle, WA",Full-time,Mid,3,119000,146000,6,2026-08-12
+JP10752,Data Analyst,Cascade Analytics,"Seattle, WA",Full-time,Entry,0,61000,75000,6,2026-07-05
+JP10753,Data Scientist,Olympic Insurance,"Seattle, WA",Full-time,Entry,1,70000,85000,5,2026-08-11
+JP10754,Data Analyst,Harbor Freight Tech,"Seattle, WA",Full-time,Mid,2,,,6,2026-09-23
+JP10755,Machine Learning Engineer,Puget Logistics,"Portland, OR",full-time,Mid,3,116000,142000,7,2026-08-02
+JP10756,Business Intelligence Analyst,Evergreen Health Systems,"Everett, WA",Full-time,Mid,4,85000,104000,7,2026-08-15
+JP10757,Business Intelligence Analyst,Puget Logistics,"Seattle, WA",Full-time,Entry,0,63000,77000,4,2026-09-26
+JP10758,Data Scientist,Northlake Software,"Redmond, WA",Full-time,Senior,5,122000,149000,6,2026-07-15
+JP10759,Data Analyst,Harbor Freight Tech,"Portland, OR",Full-time,Senior,8,,,9,2026-07-25
+JP10760,Business Intelligence Analyst,Northlake Software,"Seattle, WA",full-time,Mid,2,72000,89000,5,2026-08-22
+JP10761,Data Analyst,Summit Edu Tech,Remote,Contract,Senior,6,,,11,2026-07-06
+JP10762,Data Scientist,Capitol Hill Games,"Seattle, WA",Full-time,Mid,3,128000,157000,7,2026-08-30
+JP10763,Data Analyst,Summit Edu Tech,"Seattle, WA",Contract,Entry,1,74000,90000,6,2026-07-27
+JP10764,Data Engineer,Rainier Retail Group,"Seattle, WA",Contract,Senior,8,154000,189000,5,2026-08-04
+JP10765,Data Analyst,Emerald City Bank,"Bellevue, WA",Full-time,Mid,2,80000,97000,6,2026-08-24
+JP10766,Data Engineer,Cascade Analytics,"Seattle, WA",Full-time,Mid,4,124000,151000,9,2026-08-23
+JP10767,Data Scientist,Puget Logistics,"Everett, WA",Full-time,Mid,2,103000,126000,5,2026-09-24
+JP10768,Machine Learning Engineer,Lakeside Biotech,"Bellevue, WA",Full-time,Mid,4,,,6,2026-08-09
+JP10769,Data Scientist,Evergreen Health Systems,"Tacoma, WA",full-time,Entry,1,81000,99000,11,2026-08-03
+JP10770,Analytics Engineer,Harbor Freight Tech,"Seattle, WA",Full-time,Senior,5,,,5,2026-09-27
+JP10771,Machine Learning Engineer,Capitol Hill Games,"Seattle, WA",Full-time,Senior,7,172000,211000,6,2026-09-29
+JP10772,Software Engineer,Emerald City Bank,Remote,Contract,Entry,0,98000,120000,7,2026-08-03
+JP10773,Business Intelligence Analyst,Cascade Analytics,"Everett, WA",Contract,Mid,3,,,2,2026-08-08
+JP10774,Data Engineer,Rainier Retail Group,"Seattle, WA",Full-time,Senior,5,116000,142000,9,2026-08-08
+JP10775,Machine Learning Engineer,Capitol Hill Games,"Seattle, WA",Full Time,Mid,3,,,4,2026-07-07
+JP10776,Data Analyst,Summit Edu Tech,"Kirkland, WA",Full-time,Mid,4,131000,160000,11,2026-08-07
+JP10777,Data Scientist,Emerald City Bank,"Kirkland, WA",Full-time,Mid,4,,,3,2026-09-17
+JP10778,Data Analyst,Lakeside Biotech,Remote,Full-time,Mid,4,59000,72000,7,2026-09-22
+JP10779,Business Intelligence Analyst,Pioneer Energy,"Seattle, WA",Full-time,Entry,1,63000,77000,7,2026-09-25
+JP10780,Data Scientist,Ballard Robotics,"Bellevue, WA",Full Time,Mid,2,,,4,2026-08-31
+JP10781,Analytics Engineer,Pioneer Energy,"Seattle, WA",Full-time,Mid,3,80000,97000,4,2026-09-02
+JP10782,Analytics Engineer,Emerald City Bank,"Kirkland, WA",Contract,Senior,6,,,9,2026-07-09
+JP10783,Data Engineer,Cascade Analytics,"Redmond, WA",Full-time,Senior,6,,,2,2026-07-25
+JP10784,Data Scientist,Puget Logistics,Remote,Full Time,Lead,9,158000,194000,8,2026-09-22
+JP10785,Data Analyst,Ballard Robotics,"Seattle, WA",Full-time,Entry,0,50000,61000,6,2026-09-13
+JP10786,Data Engineer,Northlake Software,"Seattle, WA",Contract,Senior,8,60,73,10,2026-07-16
+JP10787,Data Analyst,Pioneer Energy,"Seattle, WA",Full Time,Entry,1,58000,71000,6,2026-09-17
+JP10788,Analytics Engineer,Emerald City Bank,"Kirkland, WA",Full-time,Mid,3,108000,132000,4,2026-08-12
+JP10789,Data Scientist,Olympic Insurance,"Bellevue, WA",full-time,Mid,2,105000,129000,8,2026-07-18
+JP10790,Data Scientist,Columbia Media,"Seattle, WA",Part-time,Mid,2,58000,71000,3,2026-08-20
+JP10791,Analytics Engineer,Columbia Media,"Tacoma, WA",Full-time,Senior,6,,,10,2026-08-10
+JP10792,Software Engineer,Evergreen Health Systems,"Bellevue, WA",Full-time,Senior,7,,,4,2026-08-21
+JP10793,Business Intelligence Analyst,Harbor Freight Tech,"Kirkland, WA",Contract,Lead,9,55,68,6,2026-08-14
+JP10794,Data Analyst,Sound Transit Data Co.,"Seattle, WA",Full-time,Entry,1,76000,93000,3,2026-09-04
+JP10795,Data Analyst,Ballard Robotics,Remote,Full-time,Senior,5,89000,109000,2,2026-08-08
+JP10796,Software Engineer,Cascade Analytics,"Bellevue, WA",Full-time,Senior,6,116000,142000,9,2026-09-12
+JP10797,Data Scientist,Ballard Robotics,Remote,Full-time,Mid,4,106000,129000,6,2026-09-30
+JP10798,Data Scientist,Capitol Hill Games,"Seattle, WA",Full-time,Lead,12,156000,190000,10,2026-09-17
+JP10799,Machine Learning Engineer,Capitol Hill Games,"Tacoma, WA",Full Time,Entry,1,108000,132000,3,2026-07-30
+JP10800,Data Analyst,Pioneer Energy,"Bellevue, WA",Full-time,Entry,1,54000,66000,5,2026-08-06
+JP10801,Data Analyst,Cascade Analytics,"Bellevue, WA",Full-time,Mid,3,80000,98000,4,2026-09-14
+JP10802,Data Analyst,Columbia Media,"Seattle, WA",Full-time,Entry,1,58000,71000,5,2026-09-21
+JP10803,Business Intelligence Analyst,Sound Transit Data Co.,"Seattle, WA",Full-time,Senior,5,90000,110000,8,2026-07-06
+JP10804,Machine Learning Engineer,Summit Edu Tech,"Seattle, WA",Contract,Mid,3,151000,184000,7,2026-09-12
+JP10805,Data Engineer,Harbor Freight Tech,"Portland, OR",Full-time,Mid,4,158000,193000,9,2026-07-17
+JP10806,Data Scientist,Capitol Hill Games,"Seattle, WA",Full Time,Mid,3,,,10,2026-09-11
+JP10807,Data Scientist,Puget Logistics,"Everett, WA",Part-time,Entry,1,59000,72000,6,2026-07-19
+JP10808,Data Scientist,Olympic Insurance,"Kirkland, WA",Contract,Lead,10,334400,410400,4,2026-08-20
+JP10809,Data Engineer,Northlake Software,"Redmond, WA",Full Time,Mid,2,82000,100000,4,2026-09-07
+JP10810,Data Scientist,Capitol Hill Games,"Tacoma, WA",Full-time,Senior,5,139000,170000,4,2026-08-14
+JP10811,Data Analyst,Harbor Freight Tech,Remote,Contract,Senior,5,83000,101000,2,2026-09-27
+JP10812,Data Scientist,Harbor Freight Tech,"Everett, WA",Full-time,Entry,1,103000,126000,6,2026-08-08
+JP10813,Machine Learning Engineer,Emerald City Bank,"Seattle, WA",Full-time,Mid,3,,,4,2026-09-14
+JP10814,Data Engineer,Rainier Retail Group,Remote,Full-time,Mid,2,92000,112000,5,2026-09-06
+JP10815,Data Scientist,Northlake Software,"Bellevue, WA",Full-time,Entry,1,101000,123000,7,2026-07-08
+JP10816,Data Scientist,Emerald City Bank,"Everett, WA",Full-time,Senior,7,167000,204000,13,2026-07-13
+JP10817,Data Engineer,Emerald City Bank,"Seattle, WA",Full-time,Mid,4,,,9,2026-07-12
+JP10818,Data Engineer,Harbor Freight Tech,"Seattle, WA",Full-time,Senior,6,145000,177000,8,2026-07-07
+JP10819,Data Scientist,Capitol Hill Games,"Bellevue, WA",Full-time,Senior,6,,,4,2026-08-13
+JP10820,Data Scientist,Northlake Software,"Bellevue, WA",Contract,Mid,4,151000,185000,9,2026-08-29
+JP10821,Data Engineer,Cascade Analytics,"Kirkland, WA",Full-time,Mid,2,,,4,2026-09-11
+JP10822,Machine Learning Engineer,Cascade Analytics,Remote,Full-time,Senior,6,,,6,2026-07-19
+JP10823,Data Scientist,Columbia Media,"Redmond, WA",Full-time,Mid,3,117000,142000,8,2026-07-15
+JP10824,Data Analyst,Olympic Insurance,"Seattle, WA",Full-time,Mid,2,71000,87000,8,2026-07-13
+JP10825,Software Engineer,Olympic Insurance,"Kirkland, WA",Contract,Entry,1,,,6,2026-08-15
+JP10826,Data Engineer,Northlake Software,"Seattle, WA",Full-time,Mid,2,132000,162000,6,2026-07-08
+JP10827,Data Analyst,Columbia Media,"Seattle, WA",Full-time,Senior,6,77000,94000,10,2026-09-03
+JP10828,Data Scientist,Rainier Retail Group,"Bellevue, WA",Full-time,Mid,2,105000,129000,6,2026-07-21
+JP10829,Machine Learning Engineer,Pioneer Energy,"Bellevue, WA",Full-time,Senior,5,158000,194000,8,2026-09-29
+JP10830,Data Analyst,Olympic Insurance,"Tacoma, WA",Full-time,Entry,1,68000,83000,5,2026-07-17
+JP10831,Data Scientist,Sound Transit Data Co.,Remote,Full-time,Senior,7,149000,182000,10,2026-09-11
+JP10832,Software Engineer,Sound Transit Data Co.,"Seattle, WA",Full-time,Lead,10,155000,189000,8,2026-08-05
+JP10833,Software Engineer,Olympic Insurance,"Redmond, WA",Full-time,Senior,6,143000,175000,8,2026-07-10
+JP10834,Data Scientist,Olympic Insurance,"Bellevue, WA",Full-time,Mid,3,88000,107000,7,2026-09-24
+JP10835,Business Intelligence Analyst,Pioneer Energy,"Seattle, WA",Full-time,Mid,2,71000,87000,8,2026-08-13
+JP10836,Data Scientist,Northlake Software,"Kirkland, WA",Part-time,Entry,1,49000,60000,7,2026-09-27
+JP10837,Data Scientist,Puget Logistics,"Tacoma, WA",Contract,Senior,7,61,74,8,2026-08-29
+JP10838,Business Intelligence Analyst,Harbor Freight Tech,"Tacoma, WA",Full-time,Entry,1,69000,85000,4,2026-08-05
+JP10839,Data Scientist,Emerald City Bank,"Kirkland, WA",Full Time,Lead,9,170000,208000,6,2026-07-12
+JP10840,Data Engineer,Cascade Analytics,"Seattle, WA",Full-time,Mid,2,92000,112000,8,2026-07-13
+JP10841,Data Analyst,Harbor Freight Tech,"Portland, OR",Full-time,Lead,12,130000,158000,13,2026-08-28
+JP10842,Data Scientist,Sound Transit Data Co.,"Bellevue, WA",Contract,Lead,12,,,5,2026-08-18
+JP10843,Data Scientist,Ballard Robotics,"Seattle, WA",Full-time,Entry,1,93000,114000,6,2026-09-30
+JP10844,Data Scientist,Capitol Hill Games,"Redmond, WA",Full Time,Mid,2,97000,118000,2,2026-08-06
+JP10845,Data Scientist,Sound Transit Data Co.,Remote,Contract,Senior,5,,,5,2026-07-23
+JP10846,Data Engineer,Cascade Analytics,"Everett, WA",Full-time,Entry,1,,,6,2026-07-15
+JP10847,Data Engineer,Capitol Hill Games,"Bellevue, WA",Full-time,Mid,2,114000,140000,4,2026-09-02
+JP10848,Data Analyst,Olympic Insurance,"Seattle, WA",Full-time,Mid,2,,,5,2026-09-16
+JP10849,Business Intelligence Analyst,Emerald City Bank,"Redmond, WA",Full-time,Mid,4,92000,113000,2,2026-09-02
+JP10850,Business Intelligence Analyst,Ballard Robotics,Remote,Full-time,Senior,5,,,9,2026-07-10
+JP10851,Analytics Engineer,Capitol Hill Games,"Bellevue, WA",Full-time,Mid,3,86000,105000,8,2026-08-04
+JP10852,Machine Learning Engineer,Olympic Insurance,"Tacoma, WA",Full-time,Mid,3,134000,164000,8,2026-08-12
+JP10853,Analytics Engineer,Columbia Media,"Seattle, WA",Full-time,Mid,2,,,7,2026-07-13
+JP10854,Data Scientist,Summit Edu Tech,"Seattle, WA",Full-time,Mid,4,,,3,2026-07-15
+JP10855,Data Analyst,Emerald City Bank,"Seattle, WA",Full-time,Mid,2,89000,109000,4,2026-07-28
+JP10856,Data Scientist,Columbia Media,"Everett, WA",Full-time,Entry,0,90000,111000,7,2026-08-07
+JP10857,Machine Learning Engineer,Evergreen Health Systems,"Kirkland, WA",Full-time,Senior,5,,,7,2026-07-04
+JP10858,Data Engineer,Capitol Hill Games,"Redmond, WA",full-time,Mid,3,,,5,2026-08-04
+JP10859,Data Scientist,Northlake Software,"Tacoma, WA",Full-time,Senior,7,,,10,2026-09-12
+JP10860,Data Analyst,Evergreen Health Systems,"Everett, WA",Contract,Senior,8,,,5,2026-08-14
+JP10861,Analytics Engineer,Sound Transit Data Co.,"Seattle, WA",Full-time,Lead,15,,,10,2026-07-24
+JP10862,Data Scientist,Evergreen Health Systems,"Redmond, WA",Full-time,Senior,7,112000,137000,9,2026-07-13
+JP10863,Analytics Engineer,Summit Edu Tech,"Seattle, WA",Full-time,Mid,3,117000,143000,5,2026-07-13
+JP10864,Data Engineer,Lakeside Biotech,"Seattle, WA",Full-time,Senior,6,,,13,2026-09-26
+JP10865,Data Scientist,Summit Edu Tech,"Seattle, WA",Full-time,Mid,4,127000,156000,7,2026-08-03
+JP10866,Data Engineer,Cascade Analytics,"Bellevue, WA",Contract,Mid,4,,,6,2026-09-20
+JP10867,Data Analyst,Sound Transit Data Co.,Remote,Contract,Entry,1,,,5,2026-09-21
+JP10868,Data Analyst,Emerald City Bank,"Seattle, WA",Full Time,Entry,1,66000,80000,7,2026-07-28
+JP10869,Machine Learning Engineer,Harbor Freight Tech,Remote,Full-time,Senior,6,137000,168000,6,2026-09-12
+JP10870,Data Analyst,Rainier Retail Group,Remote,Full-time,Senior,7,87000,107000,7,2026-09-12
+JP10871,Data Analyst,Lakeside Biotech,"Seattle, WA",Contract,Mid,2,,,8,2026-09-01
+JP10872,Data Engineer,Columbia Media,"Bellevue, WA",Contract,Entry,1,115000,140000,5,2026-08-25
+JP10873,Data Analyst,Columbia Media,"Seattle, WA",Full-time,Mid,4,73000,90000,5,2026-07-07
+JP10874,Business Intelligence Analyst,Sound Transit Data Co.,"Redmond, WA",Full-time,Entry,1,72000,88000,5,2026-09-06
+JP10875,Data Engineer,Olympic Insurance,"Tacoma, WA",Full-time,Senior,6,146000,178000,6,2026-07-04
+JP10876,Data Scientist,Pioneer Energy,Remote,Full-time,Entry,1,,,3,2026-07-24
+JP10877,Data Analyst,Olympic Insurance,"Seattle, WA",Contract,Mid,2,,,4,2026-09-12
+JP10878,Data Engineer,Pioneer Energy,Remote,Full Time,Entry,1,,,2,2026-09-19
+JP10879,Data Scientist,Olympic Insurance,"Redmond, WA",Full-time,Mid,2,97000,118000,9,2026-08-12
+JP10880,Data Scientist,Rainier Retail Group,"Seattle, WA",Full-time,Mid,3,117000,143000,3,2026-08-11
+JP10881,Machine Learning Engineer,Northlake Software,"Seattle, WA",Part-time,Mid,3,,,3,2026-09-17
+JP10882,Data Scientist,Pioneer Energy,"Seattle, WA",Full-time,Entry,1,89000,109000,6,2026-08-24
+JP10883,Data Analyst,Harbor Freight Tech,Remote,full-time,Mid,4,79000,97000,5,2026-07-26
+JP10884,Data Analyst,Northlake Software,"Bellevue, WA",full-time,Senior,6,109000,133000,4,2026-07-01
+JP10885,Analytics Engineer,Emerald City Bank,"Tacoma, WA",Part-time,Entry,1,55000,67000,6,2026-09-29
+JP10886,Data Engineer,Lakeside Biotech,"Portland, OR",Full-time,Mid,4,123000,151000,8,2026-09-16
+JP10887,Data Analyst,Sound Transit Data Co.,"Bellevue, WA",Full-time,Mid,4,67000,82000,6,2026-09-23
+JP10888,Data Analyst,Puget Logistics,"Everett, WA",Full-time,Mid,3,93000,113000,9,2026-08-03
+JP10889,Machine Learning Engineer,Northlake Software,"Everett, WA",Full-time,Lead,9,203000,248000,8,2026-08-05
+JP10890,Data Scientist,Olympic Insurance,"Bellevue, WA",Full-time,Senior,7,131000,160000,6,2026-09-17
+JP10891,Data Scientist,Emerald City Bank,"Seattle, WA",Full-time,Senior,6,157000,192000,6,2026-07-02
+JP10892,Machine Learning Engineer,Rainier Retail Group,"Seattle, WA",Full-time,Mid,3,122000,150000,7,2026-08-10
+JP10893,Data Analyst,Olympic Insurance,"Seattle, WA",Full Time,Mid,2,71000,87000,2,2026-08-11
+JP10894,Business Intelligence Analyst,Capitol Hill Games,Remote,Full Time,Mid,3,69000,85000,9,2026-07-14
+JP10895,Data Analyst,Harbor Freight Tech,Remote,Full-time,Senior,5,66000,81000,4,2026-08-15
+JP10896,Data Engineer,Cascade Analytics,"Kirkland, WA",Full-time,Mid,2,,,4,2026-09-11
+JP10897,Data Analyst,Puget Logistics,"Seattle, WA",Contract,Senior,8,99000,121000,9,2026-09-15
+JP10898,Software Engineer,Cascade Analytics,Remote,Full-time,Senior,5,134000,163000,6,2026-08-17
+JP10899,Machine Learning Engineer,Columbia Media,"Seattle, WA",Full-time,Senior,6,,,10,2026-08-01
+JP10900,Data Analyst,Puget Logistics,"Bellevue, WA",Full-time,Senior,5,78000,95000,7,2026-09-21
+JP10901,Machine Learning Engineer,Harbor Freight Tech,"Portland, OR",Contract,Entry,1,,,8,2026-09-21
+JP10902,Machine Learning Engineer,Capitol Hill Games,"Redmond, WA",Part-time,Mid,2,64000,78000,7,2026-08-10
+JP10903,Analytics Engineer,Puget Logistics,"Everett, WA",Full-time,Mid,2,,,5,2026-08-04
+JP10904,Data Analyst,Pioneer Energy,"Seattle, WA",Full-time,Mid,3,72000,88000,8,2026-08-09
+JP10905,Data Analyst,Columbia Media,Remote,Full-time,Mid,2,,,8,2026-07-03
+JP10906,Data Engineer,Sound Transit Data Co.,"Everett, WA",Full-time,Mid,4,104000,127000,7,2026-09-29
+JP10907,Business Intelligence Analyst,Cascade Analytics,Remote,Full-time,Lead,14,118000,145000,8,2026-08-12
+JP10908,Data Engineer,Cascade Analytics,"Redmond, WA",Full-time,Senior,5,,,3,2026-07-02
+JP10909,Data Engineer,Northlake Software,Remote,Full-time,Lead,9,148000,180000,9,2026-07-23
+JP10910,Data Analyst,Evergreen Health Systems,Remote,Full-time,Senior,5,,,6,2026-09-20
+JP10911,Data Scientist,Cascade Analytics,"Kirkland, WA",Full-time,Entry,1,116000,142000,4,2026-07-14
+JP10912,Data Engineer,Ballard Robotics,Remote,Contract,Entry,1,,,4,2026-09-20
+JP10913,Business Intelligence Analyst,Cascade Analytics,"Redmond, WA",Contract,Mid,2,35,43,5,2026-09-21
+JP10914,Data Scientist,Cascade Analytics,"Bellevue, WA",Full-time,Entry,1,81000,99000,8,2026-07-05
+JP10915,Analytics Engineer,Sound Transit Data Co.,"Seattle, WA",Full-time,Senior,5,,,12,2026-08-23
+JP10916,Data Analyst,Cascade Analytics,Remote,Contract,Mid,2,64000,79000,6,2026-09-01
+JP10917,Data Analyst,Lakeside Biotech,"Seattle, WA",Full-time,Mid,3,76000,93000,9,2026-07-12
+JP10918,Data Analyst,Northlake Software,"Portland, OR",Full-time,Mid,2,85000,103000,3,2026-09-10
+JP10919,Data Analyst,Lakeside Biotech,Remote,Full-time,Entry,1,71000,87000,6,2026-08-07
+JP10920,Business Intelligence Analyst,Harbor Freight Tech,Remote,Full-time,Mid,2,63000,77000,9,2026-09-04
+JP10921,Data Scientist,Evergreen Health Systems,"Seattle, WA",Full-time,Senior,5,,,9,2026-07-12
+JP10922,Analytics Engineer,Puget Logistics,"Seattle, WA",Full-time,Senior,5,,,5,2026-09-25
+JP10923,Data Analyst,Northlake Software,"Bellevue, WA",Full-time,Entry,1,70000,85000,6,2026-08-20
+JP10924,Data Analyst,Harbor Freight Tech,Remote,Contract,Mid,4,36,44,6,2026-08-17
+JP10925,Data Scientist,Puget Logistics,"Seattle, WA",Full-time,Mid,3,108000,131000,6,2026-09-08
+JP10926,Data Engineer,Sound Transit Data Co.,"Seattle, WA",Full-time,Mid,4,132000,161000,7,2026-08-29
+JP10927,Machine Learning Engineer,Summit Edu Tech,"Redmond, WA",Contract,Senior,5,52,64,5,2026-09-26
+JP10928,Business Intelligence Analyst,Lakeside Biotech,"Seattle, WA",Full-time,Mid,2,91000,111000,7,2026-08-22
+JP10929,Data Analyst,Cascade Analytics,"Seattle, WA",Full-time,Senior,6,74000,91000,9,2026-07-26
+JP10930,Data Scientist,Columbia Media,"Redmond, WA",Full-time,Mid,2,110000,134000,5,2026-08-31
+JP10931,Analytics Engineer,Cascade Analytics,"Seattle, WA",Full-time,Mid,4,,,5,2026-08-05
+JP10932,Data Analyst,Puget Logistics,"Seattle, WA",full-time,Mid,2,47000,57000,4,2026-07-12
+JP10933,Data Scientist,Summit Edu Tech,Remote,Full-time,Mid,2,100000,123000,7,2026-08-29
+JP10934,Machine Learning Engineer,Evergreen Health Systems,"Seattle, WA",Full Time,Mid,2,102000,124000,3,2026-07-15
+JP10935,Machine Learning Engineer,Northlake Software,Remote,full-time,Mid,2,129000,157000,5,2026-08-01
+JP10936,Data Scientist,Sound Transit Data Co.,"Redmond, WA",Full-time,Mid,3,126000,154000,5,2026-09-27
+JP10937,Machine Learning Engineer,Olympic Insurance,Remote,Full-time,Senior,6,136000,166000,5,2026-07-02
+JP10938,Software Engineer,Puget Logistics,"Redmond, WA",Full-time,Mid,2,97000,119000,5,2026-09-06
+JP10939,Software Engineer,Pioneer Energy,"Portland, OR",Full-time,Senior,6,,,6,2026-09-24
+JP10940,Data Engineer,Emerald City Bank,"Portland, OR",Full-time,Entry,0,93000,114000,7,2026-08-25
+JP10941,Data Analyst,Pioneer Energy,"Bellevue, WA",Full Time,Senior,8,90000,110000,5,2026-08-06
+JP10942,Business Intelligence Analyst,Columbia Media,Remote,Contract,Senior,6,41,51,9,2026-09-12
+JP10943,Data Analyst,Pioneer Energy,"Bellevue, WA",Full-time,Mid,4,75000,91000,3,2026-08-18
+JP10944,Data Scientist,Summit Edu Tech,Remote,Full-time,Mid,3,88000,108000,6,2026-09-06
+JP10945,Data Analyst,Capitol Hill Games,"Seattle, WA",Full-time,Mid,3,57000,70000,6,2026-07-10
+JP10946,Software Engineer,Capitol Hill Games,"Bellevue, WA",Full-time,Senior,6,142000,173000,8,2026-07-07
+JP10947,Data Engineer,Sound Transit Data Co.,"Portland, OR",Full-time,Mid,2,117000,144000,4,2026-09-07
+JP10948,Analytics Engineer,Summit Edu Tech,"Kirkland, WA",Full Time,Lead,10,128000,157000,5,2026-08-12
+JP10949,Data Analyst,Puget Logistics,"Redmond, WA",Contract,Mid,3,,,4,2026-08-10
+JP10950,Data Analyst,Pioneer Energy,Remote,Contract,Mid,4,29,36,9,2026-07-20
+JP10951,Machine Learning Engineer,Summit Edu Tech,"Seattle, WA",Full-time,Mid,4,,,8,2026-09-22
+JP10952,Machine Learning Engineer,Pioneer Energy,"Seattle, WA",Full-time,Mid,2,132000,161000,7,2026-09-12
+JP10953,Software Engineer,Summit Edu Tech,Remote,Full-time,Entry,1,117000,143000,8,2026-07-23
+JP10954,Data Engineer,Pioneer Energy,"Seattle, WA",Full-time,Entry,1,,,7,2026-08-28
+JP10955,Data Engineer,Cascade Analytics,"Seattle, WA",Full-time,Lead,9,159000,194000,8,2026-08-09
+JP10956,Data Engineer,Rainier Retail Group,"Bellevue, WA",Contract,Lead,15,71,87,8,2026-08-01
+JP10957,Data Engineer,Northlake Software,"Tacoma, WA",Full-time,Mid,3,143000,175000,6,2026-08-07
+JP10958,Data Scientist,Emerald City Bank,"Tacoma, WA",Full Time,Mid,4,,,6,2026-07-31
+JP10959,Data Scientist,Evergreen Health Systems,"Tacoma, WA",Full-time,Mid,3,88000,108000,10,2026-08-08
+JP10960,Data Analyst,Evergreen Health Systems,"Portland, OR",Full-time,Lead,9,186200,228000,11,2026-09-28
+JP10961,Data Engineer,Evergreen Health Systems,"Seattle, WA",full-time,Lead,9,124000,151000,3,2026-09-25
+JP10962,Data Engineer,Columbia Media,"Redmond, WA",Full-time,Mid,4,128000,156000,5,2026-07-17
+JP10963,Analytics Engineer,Pioneer Energy,"Seattle, WA",Contract,Mid,2,,,5,2026-08-11
+JP10964,Data Analyst,Pioneer Energy,"Redmond, WA",Full-time,Senior,8,101000,123000,4,2026-07-30
+JP10965,Data Scientist,Evergreen Health Systems,Remote,Full-time,Entry,1,87000,107000,3,2026-09-27
+JP10966,Data Engineer,Columbia Media,"Kirkland, WA",Full-time,Mid,3,105000,128000,6,2026-08-15
+JP10967,Data Scientist,Ballard Robotics,"Redmond, WA",Full-time,Senior,5,109000,133000,6,2026-08-06
+JP10968,Data Scientist,Pioneer Energy,"Seattle, WA",Contract,Senior,6,,,6,2026-09-18
+JP10969,Analytics Engineer,Emerald City Bank,Remote,Contract,Mid,3,,,8,2026-08-05
+JP10970,Data Scientist,Olympic Insurance,"Redmond, WA",Full-time,Mid,4,84000,103000,8,2026-07-17
+JP10971,Analytics Engineer,Sound Transit Data Co.,"Redmond, WA",Full-time,Senior,5,95000,117000,9,2026-09-21
+JP10972,Data Engineer,Cascade Analytics,"Redmond, WA",Full Time,Entry,1,108000,133000,7,2026-09-16
+JP10973,Data Scientist,Sound Transit Data Co.,"Bellevue, WA",Contract,Senior,8,,,8,2026-08-19
+JP10974,Business Intelligence Analyst,Summit Edu Tech,"Bellevue, WA",Contract,Senior,6,,,5,2026-07-24
+JP10975,Data Scientist,Harbor Freight Tech,Remote,Part-time,Mid,2,,,6,2026-07-21
+JP10976,Data Analyst,Lakeside Biotech,"Bellevue, WA",Full-time,Mid,2,78000,96000,6,2026-09-28
+JP10977,Machine Learning Engineer,Evergreen Health Systems,"Redmond, WA",Part-time,Mid,2,65000,80000,5,2026-09-23
+JP10978,Data Analyst,Pioneer Energy,Remote,Full-time,Entry,1,84000,102000,2,2026-07-18
+JP10979,Data Scientist,Emerald City Bank,"Seattle, WA",Full Time,Mid,3,103000,126000,5,2026-07-31
+JP10980,Analytics Engineer,Capitol Hill Games,Remote,Full Time,Mid,2,100000,122000,14,2026-07-26
+JP10981,Data Analyst,Puget Logistics,Remote,Full-time,Mid,4,81000,99000,5,2026-09-22
+JP10982,Business Intelligence Analyst,Rainier Retail Group,Remote,Full-time,Entry,0,68000,83000,2,2026-09-03
+JP10983,Data Engineer,Lakeside Biotech,"Bellevue, WA",Full-time,Senior,5,,,3,2026-08-27
+JP10984,Business Intelligence Analyst,Ballard Robotics,"Seattle, WA",Full-time,Senior,5,83000,102000,5,2026-08-12
+JP10985,Analytics Engineer,Olympic Insurance,Remote,Full Time,Mid,3,90000,110000,4,2026-08-29
+JP10986,Data Analyst,Cascade Analytics,"Bellevue, WA",Full-time,Mid,2,67000,82000,6,2026-07-17
+JP10987,Data Analyst,Evergreen Health Systems,Remote,Full-time,Mid,2,68000,84000,4,2026-07-11
+JP10988,Machine Learning Engineer,Sound Transit Data Co.,"Kirkland, WA",Contract,Entry,0,,,11,2026-07-06
+JP10989,Data Scientist,Olympic Insurance,"Seattle, WA",Full-time,Mid,2,92000,113000,7,2026-08-26
+JP10990,Analytics Engineer,Sound Transit Data Co.,"Seattle, WA",Full Time,Mid,2,,,2,2026-08-14
+JP10991,Data Scientist,Columbia Media,"Tacoma, WA",Full-time,Mid,4,130000,159000,5,2026-08-09
+JP10992,Data Engineer,Sound Transit Data Co.,"Portland, OR",Full-time,Senior,5,108000,132000,2,2026-09-03
+JP10993,Data Scientist,Pioneer Energy,"Redmond, WA",Full-time,Mid,2,,,4,2026-08-06
+JP10994,Data Analyst,Northlake Software,"Tacoma, WA",Full-time,Lead,13,124000,152000,8,2026-09-27
+JP10995,Data Engineer,Cascade Analytics,"Seattle, WA",Contract,Mid,3,100000,123000,2,2026-09-17
+JP10996,Business Intelligence Analyst,Columbia Media,"Seattle, WA",Full Time,Entry,1,,,4,2026-07-23
+JP10997,Machine Learning Engineer,Capitol Hill Games,"Tacoma, WA",Full-time,Mid,2,147000,179000,7,2026-08-14
+JP10998,Software Engineer,Capitol Hill Games,"Bellevue, WA",Full-time,Entry,1,118000,145000,1,2026-08-28
+JP10999,Data Engineer,Cascade Analytics,"Bellevue, WA",Part-time,Mid,4,73000,90000,7,2026-08-03
+JP11000,Business Intelligence Analyst,Harbor Freight Tech,"Seattle, WA",Full-time,Mid,4,96000,117000,1,2026-07-03
+JP11001,Business Intelligence Analyst,Ballard Robotics,"Redmond, WA",Contract,Mid,3,,,3,2026-07-28
+JP11002,Data Analyst,Cascade Analytics,"Bellevue, WA",Contract,Mid,4,,,9,2026-09-20
+JP11003,Data Analyst,Puget Logistics,Remote,Full-time,Mid,4,93000,113000,4,2026-08-03
+JP11004,Data Analyst,Puget Logistics,"Seattle, WA",Full-time,Mid,2,96000,117000,4,2026-07-01
+JP11005,Business Intelligence Analyst,Evergreen Health Systems,"Seattle, WA",Full-time,Mid,4,82000,100000,4,2026-08-03
+JP11006,Data Analyst,Rainier Retail Group,"Seattle, WA",Full-time,Entry,1,64000,79000,3,2026-08-31
+JP11007,Analytics Engineer,Cascade Analytics,"Seattle, WA",Full-time,Entry,1,107000,131000,6,2026-07-26
+JP11008,Data Scientist,Northlake Software,"Kirkland, WA",Full-time,Senior,6,122000,149000,6,2026-07-28
+JP11009,Data Analyst,Ballard Robotics,Remote,Full-time,Entry,1,68000,83000,2,2026-07-24
+JP11010,Data Analyst,Sound Transit Data Co.,Remote,Full-time,Mid,2,69000,84000,6,2026-08-05
+JP11011,Data Scientist,Rainier Retail Group,"Bellevue, WA",Full-time,Mid,2,96000,118000,10,2026-07-23
+JP11012,Data Engineer,Olympic Insurance,"Tacoma, WA",Contract,Mid,4,,,5,2026-07-15
+JP11013,Data Engineer,Emerald City Bank,Remote,Full-time,Entry,1,,,8,2026-08-23
+JP11014,Data Engineer,Northlake Software,"Bellevue, WA",Full-time,Lead,9,,,15,2026-08-12
+JP11015,Data Scientist,Olympic Insurance,"Seattle, WA",Contract,Mid,2,89000,108000,9,2026-08-14
+JP11016,Data Scientist,Columbia Media,"Portland, OR",Full Time,Mid,4,120000,147000,7,2026-07-03
+JP11017,Machine Learning Engineer,Summit Edu Tech,"Seattle, WA",Full-time,Mid,4,154000,188000,5,2026-09-30
+JP11018,Data Engineer,Olympic Insurance,"Bellevue, WA",Full-time,Entry,1,92000,113000,12,2026-08-08
+JP11019,Data Analyst,Pioneer Energy,"Redmond, WA",Full-time,Senior,6,,,6,2026-07-18
+JP11020,Business Intelligence Analyst,Northlake Software,"Redmond, WA",Full-time,Senior,6,92000,112000,3,2026-07-29
+JP11021,Data Engineer,Harbor Freight Tech,"Everett, WA",Full-time,Lead,15,,,7,2026-07-12
+JP11022,Business Intelligence Analyst,Pioneer Energy,Remote,Full-time,Senior,7,82000,101000,3,2026-09-11
+JP11023,Data Scientist,Puget Logistics,"Bellevue, WA",Full-time,Entry,0,91000,111000,7,2026-09-20
+JP11024,Data Scientist,Ballard Robotics,"Kirkland, WA",Full-time,Entry,1,85000,104000,4,2026-07-29
+JP11025,Data Scientist,Harbor Freight Tech,"Redmond, WA",Full-time,Mid,2,95000,116000,8,2026-09-12
+JP11026,Data Scientist,Lakeside Biotech,"Tacoma, WA",Full-time,Mid,2,98000,120000,5,2026-07-17
+JP11027,Machine Learning Engineer,Columbia Media,"Tacoma, WA",full-time,Entry,1,111000,135000,4,2026-08-11
+JP11028,Data Scientist,Harbor Freight Tech,"Bellevue, WA",Full-time,Senior,7,112000,137000,4,2026-08-31
+JP11029,Business Intelligence Analyst,Rainier Retail Group,"Seattle, WA",Part-time,Mid,2,58000,70000,2,2026-08-17
+JP11030,Machine Learning Engineer,Northlake Software,"Bellevue, WA",Part-time,Mid,3,70000,85000,7,2026-09-01
+JP11031,Data Analyst,Cascade Analytics,"Tacoma, WA",Full-time,Senior,7,78000,95000,7,2026-09-26
+JP11032,Data Analyst,Sound Transit Data Co.,"Kirkland, WA",Full-time,Senior,5,87000,106000,3,2026-09-27
+JP11033,Data Engineer,Emerald City Bank,"Seattle, WA",full-time,Mid,2,148000,181000,4,2026-09-29
+JP11034,Data Scientist,Emerald City Bank,"Kirkland, WA",Full-time,Senior,5,,,7,2026-08-29
+JP11035,Data Scientist,Harbor Freight Tech,"Seattle, WA",Contract,Entry,1,92000,113000,6,2026-08-01
+JP11036,Business Intelligence Analyst,Lakeside Biotech,"Seattle, WA",Full-time,Mid,3,93000,114000,7,2026-08-13
+JP11037,Data Analyst,Sound Transit Data Co.,"Bellevue, WA",Contract,Mid,3,,,6,2026-09-18
+JP11038,Data Scientist,Columbia Media,"Seattle, WA",Full-time,Mid,2,141000,172000,2,2026-07-27
+JP11039,Business Intelligence Analyst,Rainier Retail Group,Remote,Full-time,Mid,2,83000,101000,3,2026-09-05
+JP11040,Business Intelligence Analyst,Ballard Robotics,Remote,Full-time,Mid,3,65000,79000,8,2026-07-29
+JP11041,Data Analyst,Northlake Software,"Bellevue, WA",Contract,Mid,2,,,10,2026-08-03
+JP11042,Data Analyst,Harbor Freight Tech,"Everett, WA",Full-time,Mid,4,80000,97000,4,2026-07-31
+JP11043,Business Intelligence Analyst,Rainier Retail Group,"Tacoma, WA",Full-time,Mid,2,80000,98000,6,2026-07-04
+JP11044,Software Engineer,Olympic Insurance,"Seattle, WA",Contract,Mid,4,,,7,2026-09-23
+JP11045,Data Engineer,Summit Edu Tech,"Bellevue, WA",Full-time,Mid,3,105000,128000,7,2026-09-22
+JP11046,Data Analyst,Harbor Freight Tech,"Redmond, WA",Full-time,Mid,3,,,3,2026-08-24
+JP11047,Data Scientist,Ballard Robotics,"Bellevue, WA",Full-time,Mid,4,105000,129000,7,2026-07-10
+JP11048,Data Engineer,Emerald City Bank,"Seattle, WA",Full-time,Entry,1,,,4,2026-07-11
+JP11049,Analytics Engineer,Sound Transit Data Co.,Remote,Full-time,Senior,6,124000,151000,4,2026-09-07
+JP11050,Analytics Engineer,Pioneer Energy,"Seattle, WA",Contract,Mid,4,,,5,2026-08-10
+JP11051,Data Analyst,Pioneer Energy,"Everett, WA",Full-time,Mid,4,69000,85000,4,2026-07-07
+JP11052,Data Analyst,Ballard Robotics,"Tacoma, WA",full-time,Mid,2,64000,78000,2,2026-07-13
+JP11053,Data Analyst,Emerald City Bank,"Bellevue, WA",Full-time,Senior,5,99000,121000,5,2026-09-14
+JP11054,Machine Learning Engineer,Harbor Freight Tech,"Redmond, WA",Full-time,Senior,6,140000,171000,9,2026-08-15
+JP11055,Data Analyst,Emerald City Bank,"Kirkland, WA",Contract,Mid,4,,,1,2026-08-12
+JP11056,Data Analyst,Lakeside Biotech,"Seattle, WA",Full-time,Mid,4,108000,133000,7,2026-08-11
+JP11057,Data Analyst,Evergreen Health Systems,"Seattle, WA",Full-time,Entry,1,66000,80000,1,2026-09-07
+JP11058,Data Analyst,Pioneer Energy,Remote,Part-time,Senior,5,43000,53000,6,2026-08-20
+JP11059,Data Engineer,Northlake Software,"Kirkland, WA",Full-time,Senior,5,148000,181000,7,2026-08-17
+JP11060,Software Engineer,Rainier Retail Group,"Seattle, WA",Contract,Entry,0,40,49,6,2026-07-01
+JP11061,Data Engineer,Sound Transit Data Co.,"Seattle, WA",Full-time,Senior,6,141000,172000,4,2026-08-06
+JP11062,Data Engineer,Summit Edu Tech,"Redmond, WA",Full-time,Entry,0,116000,142000,4,2026-08-30
+JP11063,Business Intelligence Analyst,Evergreen Health Systems,"Everett, WA",Full-time,Senior,7,,,6,2026-08-23
+JP11064,Data Analyst,Rainier Retail Group,Remote,full-time,Mid,2,68000,83000,12,2026-07-19
+JP11065,Data Analyst,Puget Logistics,"Bellevue, WA",Full-time,Mid,2,,,4,2026-08-08
+JP11066,Business Intelligence Analyst,Puget Logistics,"Seattle, WA",Contract,Mid,3,,,8,2026-07-18
+JP11067,Data Scientist,Puget Logistics,"Seattle, WA",Full-time,Mid,3,140000,172000,4,2026-08-18
+JP11068,Data Analyst,Columbia Media,"Seattle, WA",Full-time,Senior,5,,,13,2026-07-09
+JP11069,Business Intelligence Analyst,Pioneer Energy,"Seattle, WA",Full Time,Mid,3,103000,126000,6,2026-07-15
+JP11070,Data Analyst,Rainier Retail Group,"Seattle, WA",Full-time,Senior,5,77000,94000,4,2026-08-22
+JP11071,Machine Learning Engineer,Ballard Robotics,"Seattle, WA",Full-time,Mid,2,121000,147000,6,2026-08-11
+JP11072,Analytics Engineer,Emerald City Bank,"Seattle, WA",Full-time,Lead,9,135000,165000,6,2026-07-29
+JP11073,Machine Learning Engineer,Northlake Software,"Seattle, WA",Full Time,Mid,3,122000,149000,3,2026-09-01
+JP11074,Data Analyst,Olympic Insurance,"Redmond, WA",Full-time,Mid,3,62000,76000,7,2026-09-23
+JP11075,Data Scientist,Ballard Robotics,"Seattle, WA",full-time,Mid,4,119000,145000,5,2026-09-28
+JP11076,Business Intelligence Analyst,Cascade Analytics,"Bellevue, WA",Full-time,Senior,6,81000,99000,6,2026-09-21
+JP11077,Data Scientist,Rainier Retail Group,"Portland, OR",Full Time,Entry,0,84000,102000,9,2026-09-10
+JP11078,Data Analyst,Sound Transit Data Co.,"Seattle, WA",Contract,Mid,3,36,43,12,2026-08-26
+JP11079,Software Engineer,Rainier Retail Group,"Seattle, WA",Full Time,Mid,2,103000,126000,9,2026-08-17
+JP11080,Data Analyst,Capitol Hill Games,"Kirkland, WA",Full-time,Entry,1,,,5,2026-09-11
+JP11081,Software Engineer,Emerald City Bank,"Seattle, WA",Full-time,Mid,3,115000,140000,8,2026-08-30
+JP11082,Software Engineer,Olympic Insurance,"Everett, WA",Full-time,Mid,3,,,6,2026-08-20
+JP11083,Data Analyst,Cascade Analytics,"Kirkland, WA",Full-time,Mid,3,73000,89000,6,2026-07-11
+JP11084,Data Scientist,Columbia Media,Remote,Contract,Mid,3,103000,126000,3,2026-09-15
+JP11085,Analytics Engineer,Sound Transit Data Co.,"Bellevue, WA",Full-time,Entry,1,103000,126000,3,2026-08-23
+JP11086,Data Scientist,Harbor Freight Tech,"Seattle, WA",Full-time,Mid,2,,,4,2026-08-03
+JP11087,Data Analyst,Northlake Software,Remote,Full-time,Mid,2,73000,89000,4,2026-08-02
+JP11088,Analytics Engineer,Ballard Robotics,"Bellevue, WA",Part-time,Mid,2,47000,58000,6,2026-07-10
+JP11089,Data Scientist,Evergreen Health Systems,"Portland, OR",Part-time,Mid,2,,,4,2026-09-10
+JP11090,Software Engineer,Northlake Software,"Seattle, WA",Part-time,Mid,2,57000,69000,7,2026-09-03
+JP11091,Data Analyst,Summit Edu Tech,Remote,Full-time,Entry,1,,,6,2026-07-12
+JP11092,Data Analyst,Northlake Software,"Bellevue, WA",Full-time,Entry,1,,,6,2026-09-26
+JP11093,Data Analyst,Olympic Insurance,"Bellevue, WA",Full Time,Senior,6,85000,104000,8,2026-09-14
+JP11094,Data Analyst,Ballard Robotics,"Bellevue, WA",Full-time,Senior,5,,,7,2026-07-13
+JP11095,Machine Learning Engineer,Evergreen Health Systems,"Kirkland, WA",Full-time,Mid,2,151000,184000,6,2026-09-26
+JP11096,Analytics Engineer,Cascade Analytics,"Kirkland, WA",Full-time,Mid,3,104000,127000,6,2026-08-31
+JP11097,Data Analyst,Lakeside Biotech,"Bellevue, WA",Full-time,Entry,1,,,5,2026-09-03
+JP11098,Software Engineer,Cascade Analytics,"Redmond, WA",Full-time,Entry,1,92000,112000,6,2026-09-10
+JP11099,Machine Learning Engineer,Ballard Robotics,"Bellevue, WA",full-time,Entry,1,126000,154000,9,2026-07-28
+JP11100,Data Scientist,Capitol Hill Games,Remote,Full Time,Entry,1,88000,107000,4,2026-09-10
+JP11101,Business Intelligence Analyst,Emerald City Bank,"Seattle, WA",Full-time,Mid,4,100000,122000,2,2026-09-03
+JP11102,Data Analyst,Olympic Insurance,"Redmond, WA",Full-time,Entry,1,58000,71000,4,2026-07-03
+JP11103,Data Scientist,Lakeside Biotech,"Bellevue, WA",Full-time,Senior,5,150000,183000,7,2026-07-13
+JP11104,Data Engineer,Cascade Analytics,"Tacoma, WA",Full-time,Mid,2,112000,136000,6,2026-08-25
+JP11105,Machine Learning Engineer,Puget Logistics,"Redmond, WA",Full-time,Senior,7,131000,161000,7,2026-08-28
+JP11106,Analytics Engineer,Harbor Freight Tech,"Everett, WA",Full-time,Mid,2,,,4,2026-09-30
+JP11107,Data Analyst,Evergreen Health Systems,Remote,Full-time,Mid,2,,,3,2026-09-01
+JP11108,Data Scientist,Northlake Software,Remote,Full-time,Mid,4,135000,165000,3,2026-08-26
+JP11109,Machine Learning Engineer,Sound Transit Data Co.,"Redmond, WA",Full-time,Senior,6,163000,199000,9,2026-07-03
+JP11110,Data Engineer,Cascade Analytics,Remote,Full-time,Mid,2,91000,111000,4,2026-08-10
+JP11111,Business Intelligence Analyst,Sound Transit Data Co.,"Seattle, WA",Full-time,Entry,1,71000,87000,4,2026-07-20
+JP11112,Business Intelligence Analyst,Capitol Hill Games,"Seattle, WA",full-time,Entry,1,,,3,2026-09-23
+JP11113,Data Analyst,Ballard Robotics,"Seattle, WA",Full-time,Mid,2,74000,90000,5,2026-07-25
+JP11114,Data Scientist,Rainier Retail Group,"Bellevue, WA",Full Time,Senior,5,,,3,2026-07-31
+JP11115,Analytics Engineer,Puget Logistics,Remote,Part-time,Senior,6,,,8,2026-07-28
+JP11116,Data Engineer,Cascade Analytics,"Portland, OR",Full-time,Mid,3,,,5,2026-07-10
+JP11117,Business Intelligence Analyst,Summit Edu Tech,"Portland, OR",Full-time,Senior,7,,,8,2026-07-19
+JP11118,Machine Learning Engineer,Rainier Retail Group,"Seattle, WA",Full-time,Senior,5,133000,162000,7,2026-07-07
+JP11119,Data Engineer,Lakeside Biotech,"Seattle, WA",Full Time,Mid,2,145000,177000,2,2026-08-30
+JP11120,Data Scientist,Pioneer Energy,"Redmond, WA",Full-time,Mid,4,,,7,2026-09-21
+JP11121,Data Scientist,Olympic Insurance,Remote,Contract,Mid,2,,,7,2026-09-11
+JP11122,Machine Learning Engineer,Sound Transit Data Co.,"Tacoma, WA",Full-time,Mid,3,131000,160000,9,2026-08-21
+JP11123,Data Analyst,Sound Transit Data Co.,"Seattle, WA",Full-time,Mid,3,97000,118000,5,2026-08-12
+JP11124,Data Analyst,Evergreen Health Systems,"Tacoma, WA",Full-time,Entry,1,91000,111000,5,2026-09-04
+JP11125,Software Engineer,Harbor Freight Tech,"Tacoma, WA",Full-time,Mid,3,114000,139000,5,2026-08-14
+JP11126,Data Scientist,Lakeside Biotech,"Bellevue, WA",Full-time,Mid,2,96000,117000,3,2026-09-28
+JP11127,Data Analyst,Rainier Retail Group,Remote,Full-time,Senior,5,,,4,2026-08-04
+JP11128,Software Engineer,Columbia Media,"Redmond, WA",Full-time,Senior,5,146000,178000,5,2026-08-29
+JP11129,Data Analyst,Evergreen Health Systems,"Tacoma, WA",Full-time,Entry,0,72000,88000,3,2026-08-05
+JP11130,Data Analyst,Evergreen Health Systems,Remote,Full-time,Entry,1,82000,101000,3,2026-09-05
+JP11131,Data Analyst,Capitol Hill Games,"Bellevue, WA",Full-time,Senior,6,80000,98000,8,2026-07-19
+JP11132,Data Engineer,Northlake Software,Remote,Full-time,Senior,7,137000,167000,5,2026-07-19
+JP11133,Business Intelligence Analyst,Summit Edu Tech,Remote,Full Time,Mid,2,107000,131000,4,2026-07-19
+JP11134,Data Analyst,Cascade Analytics,"Seattle, WA",Contract,Senior,7,,,7,2026-09-14
+JP11135,Business Intelligence Analyst,Columbia Media,Remote,Full-time,Entry,1,92000,112000,8,2026-09-15
+JP11136,Business Intelligence Analyst,Harbor Freight Tech,Remote,Full-time,Entry,1,68000,84000,7,2026-08-22
+JP11137,Business Intelligence Analyst,Evergreen Health Systems,"Tacoma, WA",Full-time,Senior,7,99000,121000,4,2026-07-28
+JP11138,Software Engineer,Rainier Retail Group,Remote,Full-time,Mid,4,,,4,2026-08-08
+JP11139,Data Scientist,Sound Transit Data Co.,Remote,Full-time,Entry,1,90000,110000,6,2026-08-14
+JP11140,Analytics Engineer,Lakeside Biotech,"Kirkland, WA",Full-time,Mid,2,94000,115000,3,2026-08-03
+JP11141,Data Analyst,Columbia Media,"Bellevue, WA",Full-time,Senior,6,97000,119000,7,2026-09-30
+JP11142,Machine Learning Engineer,Columbia Media,"Bellevue, WA",Full-time,Entry,1,112000,137000,8,2026-09-14
+JP11143,Business Intelligence Analyst,Capitol Hill Games,"Seattle, WA",Part-time,Senior,7,46000,56000,10,2026-09-10
+JP11144,Business Intelligence Analyst,Olympic Insurance,"Seattle, WA",Contract,Entry,1,82000,100000,6,2026-08-13
+JP11145,Data Engineer,Olympic Insurance,"Bellevue, WA",Full-time,Entry,1,,,4,2026-07-14
+JP11146,Data Scientist,Ballard Robotics,"Redmond, WA",Part-time,Entry,0,49000,60000,6,2026-07-27
+JP11147,Data Analyst,Rainier Retail Group,"Everett, WA",Contract,Mid,4,33,40,11,2026-09-25
+JP11148,Data Engineer,Cascade Analytics,"Seattle, WA",Full-time,Entry,0,85000,103000,6,2026-09-11
+JP11149,Data Engineer,Capitol Hill Games,"Bellevue, WA",Contract,Entry,1,,,3,2026-07-28
+JP11150,Data Analyst,Evergreen Health Systems,"Everett, WA",Full-time,Mid,3,,,7,2026-07-11
+JP11151,Data Analyst,Summit Edu Tech,Remote,Full-time,Mid,3,78000,95000,5,2026-09-02
+JP11152,Business Intelligence Analyst,Summit Edu Tech,"Tacoma, WA",full-time,Mid,2,,,7,2026-08-26
+JP11153,Data Analyst,Harbor Freight Tech,Remote,Full-time,Senior,6,76000,93000,7,2026-09-05
+JP11154,Software Engineer,Columbia Media,Remote,Full Time,Senior,7,125000,152000,10,2026-08-18
+JP11155,Data Scientist,Capitol Hill Games,"Bellevue, WA",Contract,Mid,3,,,7,2026-07-21
+JP11156,Data Analyst,Northlake Software,"Portland, OR",Full-time,Mid,3,,,7,2026-07-29
+JP11157,Data Engineer,Puget Logistics,"Redmond, WA",Full-time,Mid,3,98000,120000,2,2026-08-16
+JP11158,Data Analyst,Northlake Software,"Tacoma, WA",Full-time,Mid,4,,,5,2026-09-03
+JP11159,Data Engineer,Emerald City Bank,"Portland, OR",Full-time,Mid,3,115000,140000,5,2026-07-06
+JP11160,Data Engineer,Emerald City Bank,"Bellevue, WA",Full-time,Mid,2,91000,111000,3,2026-07-18
+JP11161,Data Scientist,Rainier Retail Group,"Redmond, WA",Contract,Senior,6,114000,139000,2,2026-09-18
+JP11162,Business Intelligence Analyst,Evergreen Health Systems,"Seattle, WA",Full-time,Lead,12,,,10,2026-09-05
+JP11163,Data Scientist,Puget Logistics,Remote,Full-time,Senior,8,,,12,2026-07-08
+JP11164,Business Intelligence Analyst,Columbia Media,"Seattle, WA",Full-time,Mid,2,90000,110000,5,2026-07-15
+JP11165,Machine Learning Engineer,Rainier Retail Group,"Seattle, WA",Full-time,Mid,3,121000,148000,3,2026-09-15
+JP11166,Data Scientist,Sound Transit Data Co.,"Everett, WA",Full-time,Lead,9,153000,187000,5,2026-08-26
+JP11167,Data Scientist,Columbia Media,"Redmond, WA",Full-time,Mid,4,121000,148000,2,2026-09-21
+JP11168,Data Analyst,Puget Logistics,"Seattle, WA",Contract,Lead,9,112000,136000,8,2026-07-14
+JP11169,Data Scientist,Puget Logistics,Remote,Full-time,Senior,7,126000,153000,9,2026-08-29
+JP11170,Data Analyst,Evergreen Health Systems,"Seattle, WA",Contract,Senior,5,,,9,2026-07-12
+JP11171,Machine Learning Engineer,Lakeside Biotech,Remote,Full-time,Mid,2,123000,151000,9,2026-07-27
+JP11172,Data Scientist,Capitol Hill Games,"Seattle, WA",Full-time,Senior,5,121000,148000,7,2026-08-24
+JP11173,Data Scientist,Sound Transit Data Co.,Remote,Contract,Entry,1,,,3,2026-09-14
+JP11174,Data Engineer,Cascade Analytics,"Seattle, WA",Contract,Entry,1,108000,132000,5,2026-08-05
+JP11175,Data Scientist,Ballard Robotics,"Bellevue, WA",Full Time,Entry,1,87000,106000,4,2026-08-16
+JP11176,Software Engineer,Cascade Analytics,"Bellevue, WA",Full-time,Senior,5,115000,141000,8,2026-08-24
+JP11177,Machine Learning Engineer,Puget Logistics,"Bellevue, WA",Full-time,Mid,4,172000,210000,3,2026-07-04
+JP11178,Data Engineer,Puget Logistics,"Seattle, WA",Full Time,Mid,3,135000,165000,10,2026-09-11
+JP11179,Data Engineer,Cascade Analytics,"Bellevue, WA",Full-time,Senior,5,131000,160000,3,2026-08-29
+JP11180,Machine Learning Engineer,Evergreen Health Systems,"Portland, OR",Full-time,Mid,4,,,5,2026-09-21
+JP11181,Data Scientist,Puget Logistics,"Everett, WA",Part-time,Entry,1,59000,72000,6,2026-07-19
+JP11182,Data Engineer,Summit Edu Tech,"Redmond, WA",Full-time,Mid,3,,,1,2026-09-18
+JP11183,Data Analyst,Pioneer Energy,Remote,Full-time,Mid,2,59000,72000,3,2026-07-16
+JP11184,Machine Learning Engineer,Summit Edu Tech,"Bellevue, WA",Full-time,Mid,3,119000,146000,2,2026-09-01
+JP11185,Data Analyst,Northlake Software,"Seattle, WA",Full-time,Mid,2,61000,75000,5,2026-08-10
+JP11186,Business Intelligence Analyst,Sound Transit Data Co.,"Seattle, WA",Full Time,Senior,5,,,9,2026-08-21
+JP11187,Business Intelligence Analyst,Capitol Hill Games,"Seattle, WA",Full-time,Mid,2,70000,86000,2,2026-08-25
+JP11188,Software Engineer,Harbor Freight Tech,"Seattle, WA",Full-time,Entry,1,100000,122000,9,2026-07-03
+JP11189,Data Scientist,Sound Transit Data Co.,"Bellevue, WA",Full-time,Mid,2,102000,125000,7,2026-07-07
+JP11190,Data Analyst,Cascade Analytics,"Bellevue, WA",Full-time,Entry,1,65000,80000,5,2026-08-11
+JP11191,Software Engineer,Lakeside Biotech,"Bellevue, WA",Full-time,Mid,2,125000,152000,5,2026-07-26
+JP11192,Machine Learning Engineer,Emerald City Bank,Remote,Full-time,Mid,4,153000,187000,1,2026-09-29
+JP11193,Data Analyst,Pioneer Energy,"Everett, WA",Full-time,Mid,3,98000,119000,2,2026-07-27
+JP11194,Data Scientist,Columbia Media,Remote,Full-time,Entry,1,96000,118000,5,2026-08-07
+JP11195,Data Analyst,Summit Edu Tech,"Kirkland, WA",Full-time,Mid,3,65000,80000,5,2026-09-28
+JP11196,Data Analyst,Ballard Robotics,"Everett, WA",full-time,Senior,6,75000,91000,3,2026-08-09
+JP11197,Data Engineer,Olympic Insurance,Remote,Contract,Mid,3,,,5,2026-09-04
+JP11198,Data Scientist,Harbor Freight Tech,"Seattle, WA",Full Time,Mid,3,109000,133000,4,2026-08-20
+JP11199,Business Intelligence Analyst,Northlake Software,"Bellevue, WA",Contract,Mid,3,81000,99000,5,2026-09-09
+JP11200,Analytics Engineer,Northlake Software,"Redmond, WA",Full-time,Mid,2,76000,93000,3,2026-08-09
+JP11201,Analytics Engineer,Lakeside Biotech,"Seattle, WA",Contract,Mid,4,,,12,2026-07-07
+JP11202,Data Scientist,Evergreen Health Systems,"Seattle, WA",Full-time,Mid,2,103000,126000,6,2026-09-23
+JP11203,Business Intelligence Analyst,Harbor Freight Tech,"Seattle, WA",Full-time,Mid,3,,,4,2026-09-07
+JP11204,Data Engineer,Northlake Software,"Seattle, WA",Full-time,Entry,1,115000,141000,4,2026-08-29
+JP11205,Data Engineer,Lakeside Biotech,"Seattle, WA",Full-time,Mid,2,107000,131000,5,2026-08-10
+JP11206,Data Analyst,Capitol Hill Games,Remote,Full-time,Mid,2,64000,79000,4,2026-07-18
+JP11207,Data Scientist,Ballard Robotics,"Portland, OR",Full-time,Mid,4,,,6,2026-08-09
+JP11208,Data Analyst,Sound Transit Data Co.,"Portland, OR",Full-time,Mid,4,,,4,2026-07-22
+JP11209,Data Analyst,Olympic Insurance,"Everett, WA",Full-time,Senior,5,90000,111000,2,2026-09-17
+JP11210,Data Analyst,Harbor Freight Tech,"Tacoma, WA",Full Time,Mid,3,88000,107000,9,2026-09-04
+JP11211,Machine Learning Engineer,Summit Edu Tech,Remote,Full-time,Entry,1,128000,156000,5,2026-08-12
+JP11212,Data Analyst,Ballard Robotics,"Tacoma, WA",Part-time,Mid,3,46000,57000,8,2026-09-16
+JP11213,Data Analyst,Pioneer Energy,Remote,Contract,Mid,4,29,36,9,2026-07-20
+JP11214,Machine Learning Engineer,Capitol Hill Games,"Bellevue, WA",full-time,Mid,2,134000,163000,5,2026-09-23
+JP11215,Data Scientist,Sound Transit Data Co.,"Seattle, WA",Full-time,Mid,2,77000,94000,5,2026-09-10
+JP11216,Data Analyst,Puget Logistics,"Bellevue, WA",Full-time,Senior,5,80000,98000,4,2026-09-27
+JP11217,Data Scientist,Sound Transit Data Co.,Remote,Full-time,Mid,3,103000,126000,10,2026-09-14
+JP11218,Business Intelligence Analyst,Northlake Software,"Seattle, WA",Full-time,Mid,4,69000,85000,7,2026-09-24
